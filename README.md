@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 28 | 17 | 4 | 4 | 2 |
+| 29 | 18 | 4 | 4 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Microsoft FLAML](https://github.com/microsoft/FLAML) | [#1679 - Preserve SVC random state during sklearn cloning](https://github.com/microsoft/FLAML/pull/1679) | In review | 29 Nov 2026 |
 | [Netflix Archaius](https://github.com/Netflix/archaius) | [#777 - Return JDBC polling snapshots](https://github.com/Netflix/archaius/pull/777) | In review | 28 Nov 2026 |
 | [Vercel serve-handler](https://github.com/vercel/serve-handler) | [#246 - Close source streams after interrupted responses](https://github.com/vercel/serve-handler/pull/246) | In review | 27 Nov 2026 |
 | [Apicurio Registry](https://github.com/Apicurio/apicurio-registry) | [#11497 - Use the config Boolean converter for the experimental gate](https://github.com/Apicurio/apicurio-registry/pull/11497) | In review | 26 Nov 2026 |
@@ -115,3 +116,6 @@ Fixes [#1720](https://github.com/kyverno/policies/issues/1720) for the VPOL poli
 
 ### Netflix Archaius #777
 Fixes [#509](https://github.com/Netflix/archaius/issues/509): makes JDCConfigReader implement Callable<PollingResponse>, with string-valued JDBC snapshots. Three regressions cover snapshot values, direct polling and empty replacement, and cleanup after SQL errors. Native Java 8 full build passes: 306 tests, zero failures, two skipped. Core suite: 235 tests, one skipped. The public call() return type changes, a source and binary compatibility change explicitly documented in the PR. Awaiting review and CI.
+
+### Microsoft FLAML #1679
+Fixes [#1678](https://github.com/microsoft/FLAML/issues/1678): preserves SVC random_state during sklearn cloning and consumes the random_seed alias. Eight regressions cover explicit states, NumPy states, seed aliases and real stacking. Six fail before the fix; all eight pass after on sklearn 1.6.1. Black and Ruff pass. A broader existing model-suite run was killed during its large test, not claimed passing. Awaiting review and CI.

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 29 | 18 | 4 | 4 | 2 |
+| 38 | 20 | 4 | 9 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -17,8 +17,11 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Vercel serve-handler](https://github.com/vercel/serve-handler) | [#246 - Close source streams after interrupted responses](https://github.com/vercel/serve-handler/pull/246) | In review | 27 Nov 2026 |
 | [Apicurio Registry](https://github.com/Apicurio/apicurio-registry) | [#11497 - Use the config Boolean converter for the experimental gate](https://github.com/Apicurio/apicurio-registry/pull/11497) | In review | 26 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) | [#1764 - Treat dropping ALL as dropping NET_RAW](https://github.com/kyverno/policies/pull/1764) | In review, bot feedback addressed; needs human review | 26 Nov 2026 |
-| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#455 - Check unchanged flags are absent from change events](https://github.com/open-feature/flagd-testbed/pull/455) | Merged 27 Nov 2026 | 26 Nov 2026 |
-| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#456 - Add fractional float integer-boundary cases](https://github.com/open-feature/flagd-testbed/pull/456) | Merged 27 Nov 2026 | 26 Nov 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#455 - Check unchanged flags are absent from change events](https://github.com/open-feature/flagd-testbed/pull/455) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#456 - Add fractional float integer-boundary cases](https://github.com/open-feature/flagd-testbed/pull/456) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#458 - Add smoke tests for standard JSON Logic operators](https://github.com/open-feature/flagd-testbed/pull/458) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#460 - Add coverage for arithmetic and computed-negative fractional weights](https://github.com/open-feature/flagd-testbed/pull/460) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#461 - Assert the error code for fractional-nested-var with an unknown variant](https://github.com/open-feature/flagd-testbed/pull/461) | 🟣 Merged 1 Dec 2026 | 1 Dec 2026 |
 | [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel) | [#14894 - Handle empty Postgres membership filters](https://github.com/microsoft/semantic-kernel/pull/14894) | In review | 26 Nov 2026 |
 | [Microsoft](https://github.com/microsoft/vscode-pylint) | [#946 - Update minimizer override for newer webpack](https://github.com/microsoft/vscode-pylint/pull/946) | In review | 26 Nov 2026 |
 | [Vercel](https://github.com/vercel/repository-dispatch) | [#24 - Retry workflow job visibility lookups](https://github.com/vercel/repository-dispatch/pull/24) | In review | 26 Nov 2026 |
@@ -33,12 +36,18 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138730 - Alerting: clean up state of rules deleted before the scheduler’s first tick](https://github.com/grafana/grafana/pull/138730) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138737 - Alerting: retry file provisioning on optimistic-lock conflicts](https://github.com/grafana/grafana/pull/138737) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🟡 In review | 24 Nov 2026 |
-| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🟡 In review | 24 Nov 2026 |
+| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔴 Closed (superseded by [#139028](https://github.com/grafana/grafana/pull/139028)) | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🟡 In review | 25 Nov 2026 |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#357 - Remove the unused semver dev dependency from the ECharts package](https://github.com/grafana/dataviz/pull/357) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) (CNCF) | [#1758 - fix(other-vpol/check-nvidia-gpu): check image exemptions against exceptions.allowedImages](https://github.com/kyverno/policies/pull/1758) | 🟡 In review (Copilot-bot approved; needs human maintainer approval) | 23 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) (CNCF) | [#1759 - fix(other-vpol/block-large-images): check image exemptions against exceptions.allowedImages](https://github.com/kyverno/policies/pull/1759) | 🟡 In review (Copilot-bot approved; needs human maintainer approval) | 23 Nov 2026 |
 | [Drone Tasking Manager](https://github.com/hotosm/drone-tm) (HOT) | [#938 - feat(flight-planner): add Potensic Eve (iOS) waypoints.json output](https://github.com/hotosm/drone-tm/pull/938) | 🟡 In review (maintainer changes addressed, awaiting re-review) | 24 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37151 - fix(search-backend-module-elasticsearch): set minimum_should_match when filters are present](https://github.com/backstage/backstage/pull/37151) | 🟢 Approved by AmbrishRamachandiran (human; not merged) | 26 Nov 2026 |
+| [Argo CD](https://github.com/argoproj/argo-cd) (CNCF) | [#31363 - Revert enable auto-sync checkbox when confirmation is cancelled](https://github.com/argoproj/argo-cd/pull/31363) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
+| [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
+| [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
+| [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
+| [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37165 - fix(scaffolder-backend): deliver completion events once per connection](https://github.com/backstage/backstage/pull/37165) | Draft, CI 24/24 green; awaiting ready-PR slot | 26 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37166 - fix(scaffolder-backend): tie cancellation watcher to worker lifecycle](https://github.com/backstage/backstage/pull/37166) | Draft, CI 24/24 green; awaiting ready-PR slot | 26 Nov 2026 |
 
@@ -70,6 +79,8 @@ Fixes [#138729](https://github.com/grafana/grafana/issues/138729). Concurrent fi
 Fixes [#138739](https://github.com/grafana/grafana/issues/138739). A datasource stream could publish its whole result before the client’s subscription completed; those publications are dropped and the search list loads forever. The stream now starts only after the subscribe reply is written, via centrifuge’s `SubscriptionReady`. Includes 2 new dispatcher tests.
 
 ### Grafana #138815
+Closed unmerged 1 Dec 2026: maintainer mckn landed the same fix on main in [#139028](https://github.com/grafana/grafana/pull/139028) with a wider mapper refactor, superseding this PR.
+
 Fixes [#138782](https://github.com/grafana/grafana/issues/138782). With `plugins.useMTPluginSettings` enabled, `updateAppPluginSettings` diffed the stored Settings resource against an update built only from the fields the caller passed, so any omitted field (like `enabled`, `pinned`, or an existing secret) was deleted server-side. The update is now merged over the stored resource, matching the legacy endpoint: omitted fields stay unchanged, `secureJsonData` merges per key, `jsonData` replaces as a whole. Includes a regression test for the omitted-fields case.
 
 ### Grafana #138882
@@ -85,7 +96,7 @@ Part of [#20955](https://github.com/backstage/backstage/issues/20955). `WelcomeT
 Part of [#20955](https://github.com/backstage/backstage/issues/20955). `EntityLayout`'s header/document title now resolves through the catalog presentation API instead of raw `metadata.title`/`name`, keeping it consistent with the rest of Backstage. Includes a changeset and a test with a mocked presentation API.
 
 ### Drone Tasking Manager #938
-Refs [#933](https://github.com/hotosm/drone-tm/issues/933). Adds Atom 2 iOS `waypoints.json` export with `createPotensicV2IosJson` in `potensic_v2_ios.js`. Nov 26 maintainer follow-up addressed in aa1ddaa: Android/iOS entries share the drone dropdown, platform values are `android` / `ios`, and the unused hover input is removed while `wp_hover_time` stays zero. The 200-waypoint download guard remains. All 401 tests and production build pass; upstream checks green, awaiting human re-review.
+Refs [#933](https://github.com/hotosm/drone-tm/issues/933). Adds Atom 2 iOS `waypoints.json` export with `createPotensicV2IosJson` in `potensic_v2_ios.js`. Nov 26 maintainer follow-up addressed in aa1ddaa: Android/iOS entries share the drone dropdown, platform values are `android` / `ios`, and the unused hover input is removed while `wp_hover_time` stays zero. The 200-waypoint download guard remains. Branch merged with the latest dev on the maintainer's request after his thermal flightplan release: the outputs.ts import overlap is resolved and potensicApp is optional in buildOutputs after his params narrowing. All 610 tests, tsc and the production build pass; upstream checks green, awaiting human re-review.
 
 ### flagd testbed #453
 Adds a single-argument `if` targeting scenario for issue [#452](https://github.com/open-feature/flagd-testbed/issues/452). Maintainer rename requests were addressed. Merged on 26 Nov 2026 at 20:36 IST.
@@ -97,7 +108,7 @@ Fix the `check-nvidia-gpu` and `block-large-images` validating policies to check
 Fixes [#10224](https://github.com/jaegertracing/jaeger/issues/10224). The in-memory storage backend ignored uppercase trace/span IDs; the fix matches the filter constants case-insensitively.
 
 ### Microsoft Semantic Kernel #14894
-Fixes [#14891](https://github.com/microsoft/semantic-kernel/issues/14891). Empty Postgres membership filters emit FALSE/TRUE, preserving left-operand validation and surrounding parameter order. Nine new regressions fail before the fix.159Postgres tests and237combined data/Postgres tests pass;5queries on a disposable localPostgres instance pass, includingNULL. Ruff/format checks pass andMicrosoftCLAgreen. Full repository suites not run; optionalChroma module excluded from shared-data run.
+Fixes [#14891](https://github.com/microsoft/semantic-kernel/issues/14891). Empty Postgres membership filters emit FALSE/TRUE, preserving left-operand validation and surrounding parameter order. Nine new regressions fail before the fix. 159 Postgres tests and 237 combined data/Postgres tests pass; 5 queries on a disposable local Postgres instance pass, including NULL. Ruff/format checks pass andMicrosoftCLAgreen. Full repository suites not run; optionalChroma module excluded from shared-data run.
 
 ### flagd testbed #455
 Closes [#428](https://github.com/open-feature/flagd-testbed/issues/428): adds an unchanged flag and a separate scenario that rejects unchanged keys in change-event payloads. Gherkin lint passes; SDK scenario execution was not run here. Merged 27 Nov 2026 at 02:40 IST.
@@ -119,3 +130,24 @@ Fixes [#509](https://github.com/Netflix/archaius/issues/509): makes JDCConfigRea
 
 ### Microsoft FLAML #1679
 Fixes [#1678](https://github.com/microsoft/FLAML/issues/1678): preserves SVC random_state during sklearn cloning and consumes the random_seed alias. Eight regressions cover explicit states, NumPy states, seed aliases and real stacking. Review follow-up checks the fitted stacking seed and complete RNG state. Seven fail before the fix; all eight pass after on sklearn 1.6.1. Black and Ruff pass. A broader existing model-suite run was killed during its large test, not claimed passing. Review gaps addressed in d85e37a. All three CI workflows passed, including the multi-platform Python build matrix, pre-commit and docs. Automated review approved; human review is still needed.
+
+### Grafana dataViz #357
+Closes [#344](https://github.com/grafana/dataviz/issues/344): removes the unused `semver` devDependency from `@plugins/grafana-echarts` and regenerates the lockfile; the lockfile diff is semver-only. Type-check and Prettier pass; the full checks suite ran in CI. Approved by fastfrwrd and gtk-grafana; merged by gtk-grafana on 1 Dec 2026, within hours of opening.
+
+### Argo CD #31363
+Fixes [#31362](https://github.com/argoproj/argo-cd/issues/31362): the enable auto-sync checkbox in the app creation panel stayed ticked when the user cancelled the confirmation dialog; it now reverts. Merged 1 Dec 2026.
+
+### flagd testbed #458, #460 and #461
+Evaluator coverage for the flagd e2e testbed: smoke tests for the standard JSON Logic operators (closes [#374](https://github.com/open-feature/flagd-testbed/issues/374)), coverage for arithmetic and computed-negative fractional weights (closes [#459](https://github.com/open-feature/flagd-testbed/issues/459)), and an error-code assertion for fractional-nested-var with an unknown variant. All three approved by aepfli and merged on 1 Dec 2026.
+
+### Microsoft VS Code MSSQL #23340
+Fixes [#23339](https://github.com/microsoft/vscode-mssql/issues/23339): clicking a JSON cell pretty-printed through a JSON.parse + JSON.stringify round-trip, losing decimal formatting (9.00 showed as 9) and bigint precision. Now reuses the repo's lossless prettyPrintCellText tokenizer helper. Regression test added; the cell document unit suite passes 12/12. Microsoft CLA green. Awaiting review.
+
+### kpt #4897
+Partial fix for [#4868](https://github.com/kptdev/kpt/issues/4868): krmvalidate no longer reads Kptfiles of .krmignore-excluded subpackages. Awaiting review.
+
+### OpenKruise Charts #234
+Fixes [openkruise/rollouts#347](https://github.com/openkruise/rollouts/issues/347): the kruise-rollout chart now sets WEBHOOK_PORT from rollout.webhook.port. Awaiting review.
+
+### Microsoft TypeSpec #12683
+Opened and closed on 30 Nov 2026: maintainer baywet closed it unmerged, not accepting external pull requests for that issue. Fix approach documented in the PR for reference.

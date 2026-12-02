@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 43 | 23 | 4 | 10 | 2 |
+| 44 | 24 | 4 | 10 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -50,6 +50,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
 | [Netflix VMAF](https://github.com/Netflix/vmaf) (Netflix) | [#1754 - ciede: use BT.709 YCbCr coefficients for the RGB conversion](https://github.com/Netflix/vmaf/pull/1754) | 🟡 In review | 2 Dec 2026 |
 | [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
+| [Netflix Photon](https://github.com/Netflix/photon) (Netflix) | [#426 - Validate RGBAComponents order in J2CLayout](https://github.com/Netflix/photon/pull/426) | 🟡 In review | 3 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟣 Merged 2 Dec 2026 | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
@@ -71,6 +72,9 @@ Fixes [#245](https://github.com/Netflix/concurrency-limits/issues/245). A reques
 
 ### Kuadrant dns-operator #860
 Fixes [#651](https://github.com/Kuadrant/dns-operator/issues/651). Documents the endpoint provider in `docs/provider.md` and lists it under the supported providers: how to specify it from a DNSRecord (secret of type `kuadrant.io/endpoint` in `spec.providerRef`, plus the optional `ENDPOINT_GVR` and `ENDPOINT_ZONE_RECORD_LABEL` keys with their defaults) and what to expect when using it. Opened 2 Dec 2026; maintainer philbrookes requested changes the same day, addressed; awaiting re-review.
+
+### Netflix Photon #426
+Fixes [#425](https://github.com/Netflix/photon/issues/425). Photon now reports a non-fatal composition error when J2CLayout RGBAComponents are not R, G, B (or Y, U, V) in order followed by Null components. Added YUV and RGB order tests; they fail on unmodified master. Application2ExtendedCompositionTest passes 19/19; rest of the suite not run. Opened 3 Dec 2026.
 
 ### krkn-hub #433
 Refs [#333](https://github.com/krkn-chaos/krkn-hub/issues/333) and [#335](https://github.com/krkn-chaos/krkn-hub/issues/335). Follow-up to [#336](https://github.com/krkn-chaos/krkn-hub/pull/336) and [#334](https://github.com/krkn-chaos/krkn-hub/pull/334), which fixed the `~kubeconfig` mount path and the `TELEMTRY` typo in one place each; this fixes the same two mistakes in the 21 scenario docs that still had them. Opened and merged 2 Dec 2026 after approval from the maintainer.

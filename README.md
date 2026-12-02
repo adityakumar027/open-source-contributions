@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 38 | 19 | 4 | 9 | 2 |
+| 38 | 20 | 4 | 9 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -35,7 +35,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37112 - cli-module-lint: resolve eslint and globby for repo lint workers from the module](https://github.com/backstage/backstage/pull/37112) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138730 - Alerting: clean up state of rules deleted before the scheduler’s first tick](https://github.com/grafana/grafana/pull/138730) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138737 - Alerting: retry file provisioning on optimistic-lock conflicts](https://github.com/grafana/grafana/pull/138737) | 🟡 In review | 24 Nov 2026 |
-| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🔴 Closed (fix merged via maintainer PR [#139445](https://github.com/grafana/grafana/pull/139445), commits credited) | 24 Nov 2026 |
+| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔴 Closed (superseded by [#139028](https://github.com/grafana/grafana/pull/139028)) | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🟡 In review | 25 Nov 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#357 - Remove the unused semver dev dependency from the ECharts package](https://github.com/grafana/dataviz/pull/357) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
@@ -47,6 +47,8 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
 | [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
+| [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
+| [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟡 In review | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37165 - fix(scaffolder-backend): deliver completion events once per connection](https://github.com/backstage/backstage/pull/37165) | Draft, CI 24/24 green; awaiting ready-PR slot | 26 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37166 - fix(scaffolder-backend): tie cancellation watcher to worker lifecycle](https://github.com/backstage/backstage/pull/37166) | Draft, CI 24/24 green; awaiting ready-PR slot | 26 Nov 2026 |
@@ -54,6 +56,12 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### Kuadrant dns-operator #860
+Fixes [#651](https://github.com/Kuadrant/dns-operator/issues/651). Documents the endpoint provider in `docs/provider.md` and lists it under the supported providers: how to specify it from a DNSRecord (secret of type `kuadrant.io/endpoint` in `spec.providerRef`, plus the optional `ENDPOINT_GVR` and `ENDPOINT_ZONE_RECORD_LABEL` keys with their defaults) and what to expect when using it. Opened 2 Dec 2026; maintainer philbrookes requested changes the same day, addressed; awaiting re-review.
+
+### krkn-hub #433
+Refs [#333](https://github.com/krkn-chaos/krkn-hub/issues/333) and [#335](https://github.com/krkn-chaos/krkn-hub/issues/335). Follow-up to [#336](https://github.com/krkn-chaos/krkn-hub/pull/336) and [#334](https://github.com/krkn-chaos/krkn-hub/pull/334), which fixed the `~kubeconfig` mount path and the `TELEMTRY` typo in one place each; this fixes the same two mistakes in the 21 scenario docs that still had them. Opened 2 Dec 2026, checks green, awaiting review.
 
 ### Backstage #37151
 
@@ -76,8 +84,6 @@ Fixes [#138611](https://github.com/grafana/grafana/issues/138611). A rule delete
 Fixes [#138729](https://github.com/grafana/grafana/issues/138729). Concurrent file-provisioning reloads on HA replicas could hit an optimistic-lock version conflict and fail the whole reload with a 500. The provisioner now retries rule operations up to 3 times on `ErrOptimisticLock`, re-fetching the rule for a fresh version each attempt, with 3 new tests.
 
 ### Grafana #138752
-Closed unmerged 2 Dec 2026: reviewer ryantxu moved the six original commits unchanged, with authorship credited, into [#139445](https://github.com/grafana/grafana/pull/139445) - an in-repo branch so full CI could run with added integration and unit tests - and merged it there. The fix is in main; this PR itself is not counted as merged.
-
 Fixes [#138739](https://github.com/grafana/grafana/issues/138739). A datasource stream could publish its whole result before the client’s subscription completed; those publications are dropped and the search list loads forever. The stream now starts only after the subscribe reply is written, via centrifuge’s `SubscriptionReady`. Includes 2 new dispatcher tests.
 
 ### Grafana #138815

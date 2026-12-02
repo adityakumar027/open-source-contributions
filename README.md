@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 42 | 23 | 4 | 9 | 2 |
+| 43 | 24 | 4 | 9 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -46,6 +46,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Argo CD](https://github.com/argoproj/argo-cd) (CNCF) | [#31363 - Revert enable auto-sync checkbox when confirmation is cancelled](https://github.com/argoproj/argo-cd/pull/31363) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
 | [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
+| [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: treat a leading slash in a package name as the repo root](https://github.com/kptdev/porch/pull/1410) | 🟡 In review | 2 Dec 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
 | [Netflix VMAF](https://github.com/Netflix/vmaf) (Netflix) | [#1754 - ciede: use BT.709 YCbCr coefficients for the RGB conversion](https://github.com/Netflix/vmaf/pull/1754) | 🟡 In review | 2 Dec 2026 |
 | [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
@@ -58,6 +59,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### kpt porch #1410
+Fixes [#897](https://github.com/kptdev/porch/issues/897). `porchctl rpkg init /subdirectory/pkg` worked, but running it again was not caught as already existing, because the name with the leading slash was compared as a plain string against the stored `subdirectory/pkg`. Package names are now normalized (leading and trailing slashes and `//` dropped) before the exists and path-overlap checks, with a small `NormalizePackageName` helper. Opened 2 Dec 2026.
 
 ### Netflix VMAF #1754
 Fixes [#1739](https://github.com/Netflix/vmaf/issues/1739). The CIEDE2000 feature read limited-range YCbCr but converted to RGB with analogue-YUV coefficients, so coloured pixels were misread. Switched to the BT.709 YCbCr coefficients; greys unchanged. Added a pure-red unit test and updated the expected score (33.107557 to 33.115989 on the 576x324 pair). Full libvmaf meson suite passes 26/26; python suite and asm builds not run. Opened 2 Dec 2026.

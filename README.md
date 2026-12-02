@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 40 | 21 | 4 | 9 | 2 |
+| 41 | 22 | 4 | 9 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -47,6 +47,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
 | [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
+| [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟡 In review | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
@@ -56,6 +57,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### Netflix concurrency-limits #246
+Fixes [#245](https://github.com/Netflix/concurrency-limits/issues/245). A request reported as a drop that failed fast could become the no-load RTT in VegasLimit (and feed GradientLimit's baseline) before the drop was counted. Dropped samples now never set the no-load RTT and still reduce the limit. Regression tests added; core suite passes except BlockingLimiterTest.testTimeout, which fails the same on unmodified main. Opened 2 Dec 2026.
 
 ### Kuadrant dns-operator #860
 Fixes [#651](https://github.com/Kuadrant/dns-operator/issues/651). Documents the endpoint provider in `docs/provider.md` and lists it under the supported providers: how to specify it from a DNSRecord (secret of type `kuadrant.io/endpoint` in `spec.providerRef`, plus the optional `ENDPOINT_GVR` and `ENDPOINT_ZONE_RECORD_LABEL` keys with their defaults) and what to expect when using it. Opened 2 Dec 2026; maintainer philbrookes requested changes the same day, addressed; awaiting re-review.

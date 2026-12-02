@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 41 | 22 | 4 | 9 | 2 |
+| 42 | 23 | 4 | 9 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -47,6 +47,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
 | [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
+| [Netflix VMAF](https://github.com/Netflix/vmaf) (Netflix) | [#1754 - ciede: use BT.709 YCbCr coefficients for the RGB conversion](https://github.com/Netflix/vmaf/pull/1754) | 🟡 In review | 2 Dec 2026 |
 | [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟡 In review | 2 Dec 2026 |
@@ -57,6 +58,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### Netflix VMAF #1754
+Fixes [#1739](https://github.com/Netflix/vmaf/issues/1739). The CIEDE2000 feature read limited-range YCbCr but converted to RGB with analogue-YUV coefficients, so coloured pixels were misread. Switched to the BT.709 YCbCr coefficients; greys unchanged. Added a pure-red unit test and updated the expected score (33.107557 to 33.115989 on the 576x324 pair). Full libvmaf meson suite passes 26/26; python suite and asm builds not run. Opened 2 Dec 2026.
 
 ### Netflix concurrency-limits #246
 Fixes [#245](https://github.com/Netflix/concurrency-limits/issues/245). A request reported as a drop that failed fast could become the no-load RTT in VegasLimit (and feed GradientLimit's baseline) before the drop was counted. Dropped samples now never set the no-load RTT and still reduce the limit. Regression tests added; core suite passes except BlockingLimiterTest.testTimeout, which fails the same on unmodified main. Opened 2 Dec 2026.

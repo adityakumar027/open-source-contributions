@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 45 | 25 | 4 | 10 | 2 |
+| 46 | 26 | 4 | 10 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -52,6 +52,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
 | [Netflix Photon](https://github.com/Netflix/photon) (Netflix) | [#426 - Validate RGBAComponents order in J2CLayout](https://github.com/Netflix/photon/pull/426) | 🟡 In review | 3 Dec 2026 |
 | [AWS CLI](https://github.com/aws/aws-cli) (Amazon) | [#11019 - Fix table output for lists that mix a scalar and a dict](https://github.com/aws/aws-cli/pull/11019) | 🟡 In review | 3 Dec 2026 |
+| [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) (Amazon) | [#6619 - fix(train): honor SAGEMAKER_VALIDATE_ROLE in staging bucket check](https://github.com/aws/sagemaker-python-sdk/pull/6619) | 🟡 In review | 3 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟣 Merged 2 Dec 2026 | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
@@ -79,6 +80,9 @@ Fixes [#425](https://github.com/Netflix/photon/issues/425). Photon now reports a
 
 ### AWS CLI #11019
 Related to [#11018](https://github.com/aws/aws-cli/issues/11018) (table half; the text half is in an existing PR). `--output table` crashed or printed an object's keys when `--query` returned a scalar followed by an object. A dict in that position now gets its own section. Unit tests for output pass (60); the new test fails on unmodified v2; rest of the suite not run. Opened 3 Dec 2026.
+
+### SageMaker Python SDK #6619
+Fixes [#6618](https://github.com/aws/sagemaker-python-sdk/issues/6618): `ModelTrainer` now skips the `iam:SimulatePrincipalPolicy` staging bucket check when `SAGEMAKER_VALIDATE_ROLE` is false, 0 or no. New unit tests fail without the change and pass with it; integration tests not run. Opened 3 Dec 2026.
 
 ### krkn-hub #433
 Refs [#333](https://github.com/krkn-chaos/krkn-hub/issues/333) and [#335](https://github.com/krkn-chaos/krkn-hub/issues/335). Follow-up to [#336](https://github.com/krkn-chaos/krkn-hub/pull/336) and [#334](https://github.com/krkn-chaos/krkn-hub/pull/334), which fixed the `~kubeconfig` mount path and the `TELEMTRY` typo in one place each; this fixes the same two mistakes in the 21 scenario docs that still had them. Opened and merged 2 Dec 2026 after approval from the maintainer.

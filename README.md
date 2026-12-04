@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 46 | 22 | 6 | 11 | 2 |
+| 46 | 22 | 6 | 12 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -35,7 +35,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37112 - cli-module-lint: resolve eslint and globby for repo lint workers from the module](https://github.com/backstage/backstage/pull/37112) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138730 - Alerting: clean up state of rules deleted before the scheduler’s first tick](https://github.com/grafana/grafana/pull/138730) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138737 - Alerting: retry file provisioning on optimistic-lock conflicts](https://github.com/grafana/grafana/pull/138737) | 🟡 In review | 24 Nov 2026 |
-| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🔷 Shipped upstream: my 6 commits, with my authorship, landed in main through [#139445](https://github.com/grafana/grafana/pull/139445) (merge commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). Not counted in Merged | 24 Nov 2026 |
+| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🟣 Merged via [#139445](https://github.com/grafana/grafana/pull/139445) (my 6 commits, authorship kept; merge commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). The PR itself shows closed on GitHub | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔷 Superseded: a maintainer landed the same fix in [#139028](https://github.com/grafana/grafana/pull/139028) (merge commit [4c7141f](https://github.com/grafana/grafana/commit/4c7141f0ad146b0d7d92c044f04549d615940a96)). Not counted in Merged | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🟡 In review | 25 Nov 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#357 - Remove the unused semver dev dependency from the ECharts package](https://github.com/grafana/dataviz/pull/357) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
@@ -108,7 +108,7 @@ Fixes [#138611](https://github.com/grafana/grafana/issues/138611). A rule delete
 Fixes [#138729](https://github.com/grafana/grafana/issues/138729). Concurrent file-provisioning reloads on HA replicas could hit an optimistic-lock version conflict and fail the whole reload with a 500. The provisioner now retries rule operations up to 3 times on `ErrOptimisticLock`, re-fetching the rule for a fresh version each attempt, with 3 new tests.
 
 ### Grafana #138752
-Shipped upstream 2 Dec 2026: reviewer ryantxu moved the six original commits unchanged, with my authorship credited, into [#139445](https://github.com/grafana/grafana/pull/139445) - an in-repo branch so full CI could run with added integration and unit tests - and merged it there (commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). The fix is in main. Not counted in the Merged total.
+Merged via #139445 on 2 Dec 2026 (my 6 commits, authorship kept; the PR itself shows closed on GitHub): reviewer ryantxu moved the six original commits unchanged, with my authorship credited, into [#139445](https://github.com/grafana/grafana/pull/139445) - an in-repo branch so full CI could run with added integration and unit tests - and merged it there (commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). The fix is in main.
 
 Fixes [#138739](https://github.com/grafana/grafana/issues/138739). A datasource stream could publish its whole result before the client’s subscription completed; those publications are dropped and the search list loads forever. The stream now starts only after the subscribe reply is written, via centrifuge’s `SubscriptionReady`. Includes 2 new dispatcher tests.
 

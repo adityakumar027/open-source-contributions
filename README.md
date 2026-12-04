@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 46 | 23 | 5 | 11 | 2 |
+| 46 | 22 | 6 | 11 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -16,7 +16,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Netflix Archaius](https://github.com/Netflix/archaius) | [#777 - Return JDBC polling snapshots](https://github.com/Netflix/archaius/pull/777) | In review | 28 Nov 2026 |
 | [Vercel serve-handler](https://github.com/vercel/serve-handler) | [#246 - Close source streams after interrupted responses](https://github.com/vercel/serve-handler/pull/246) | In review | 27 Nov 2026 |
 | [Apicurio Registry](https://github.com/Apicurio/apicurio-registry) | [#11497 - Use the config Boolean converter for the experimental gate](https://github.com/Apicurio/apicurio-registry/pull/11497) | In review | 26 Nov 2026 |
-| [Kyverno Policies](https://github.com/kyverno/policies) | [#1764 - Treat dropping ALL as dropping NET_RAW](https://github.com/kyverno/policies/pull/1764) | In review, bot feedback addressed; needs human review | 26 Nov 2026 |
+| [Kyverno Policies](https://github.com/kyverno/policies) | [#1764 - Treat dropping ALL as dropping NET_RAW](https://github.com/kyverno/policies/pull/1764) | 🟢 Approved by MaxRink (human; not merged) | 26 Nov 2026 |
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#455 - Check unchanged flags are absent from change events](https://github.com/open-feature/flagd-testbed/pull/455) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#456 - Add fractional float integer-boundary cases](https://github.com/open-feature/flagd-testbed/pull/456) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#458 - Add smoke tests for standard JSON Logic operators](https://github.com/open-feature/flagd-testbed/pull/458) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |

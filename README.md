@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 48 | 24 | 6 | 12 | 2 |
+| 49 | 25 | 6 | 12 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -55,6 +55,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) (Amazon) | [#6619 - fix(train): honor SAGEMAKER_VALIDATE_ROLE in staging bucket check](https://github.com/aws/sagemaker-python-sdk/pull/6619) | 🟡 In review | 3 Dec 2026 |
 | [Bedrock AgentCore SDK](https://github.com/aws/bedrock-agentcore-sdk-python) (Amazon) | [#774 - fix(memory): default include_parent_branches to False in MemorySession.get_last_k_turns](https://github.com/aws/bedrock-agentcore-sdk-python/pull/774) | 🟡 In review | 4 Dec 2026 |
 | [LangExtract](https://github.com/google/langextract) (Google) | [#669 - Skip repeated ungrounded extractions when merging passes](https://github.com/google/langextract/pull/669) | 🟡 In review | 4 Dec 2026 |
+| [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟣 Merged 2 Dec 2026 | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
@@ -91,6 +92,9 @@ Fixes [#760](https://github.com/aws/bedrock-agentcore-sdk-python/issues/760). `M
 
 ### LangExtract #669
 Fixes [#645](https://github.com/google/langextract/issues/645). With `extraction_passes > 1`, an ungrounded extraction (no `char_interval`) was never seen as overlapping, so it was added again on every pass. A later-pass ungrounded extraction is now dropped when an earlier pass returned the same class and text. Two new tests (one fails on main); annotation and resolver suites pass (132). AI assistance disclosed. Opened 4 Dec 2026.
+
+### Cloud SQL Node.js Connector #669
+Fixes [#656](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/issues/656). A background certificate refresh that rejected after `close()` (no established connection) was left unhandled, and so was the promise `forceRefresh()` chained on it, so Node exited. Both are now handled; direct `refresh()` callers still receive the error. New test fails on main and passes now; instance, connector and DNS suites pass. AI assistance disclosed. Opened 4 Dec 2026.
 
 ### krkn-hub #433
 Refs [#333](https://github.com/krkn-chaos/krkn-hub/issues/333) and [#335](https://github.com/krkn-chaos/krkn-hub/issues/335). Follow-up to [#336](https://github.com/krkn-chaos/krkn-hub/pull/336) and [#334](https://github.com/krkn-chaos/krkn-hub/pull/334), which fixed the `~kubeconfig` mount path and the `TELEMTRY` typo in one place each; this fixes the same two mistakes in the 21 scenario docs that still had them. Opened and merged 2 Dec 2026 after approval from the maintainer.

@@ -6,13 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 46 | 24 | 5 | 10 | 2 |
+| 46 | 23 | 5 | 11 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
-| [Microsoft FLAML](https://github.com/microsoft/FLAML) | [#1679 - Preserve SVC random state during sklearn cloning](https://github.com/microsoft/FLAML/pull/1679) | In review | 29 Nov 2026 |
+| [Microsoft FLAML](https://github.com/microsoft/FLAML) | [#1679 - Preserve SVC random state during sklearn cloning](https://github.com/microsoft/FLAML/pull/1679) | 🟣 Merged 4 Dec 2026 | 29 Nov 2026 |
 | [Netflix Archaius](https://github.com/Netflix/archaius) | [#777 - Return JDBC polling snapshots](https://github.com/Netflix/archaius/pull/777) | In review | 28 Nov 2026 |
 | [Vercel serve-handler](https://github.com/vercel/serve-handler) | [#246 - Close source streams after interrupted responses](https://github.com/vercel/serve-handler/pull/246) | In review | 27 Nov 2026 |
 | [Apicurio Registry](https://github.com/Apicurio/apicurio-registry) | [#11497 - Use the config Boolean converter for the experimental gate](https://github.com/Apicurio/apicurio-registry/pull/11497) | In review | 26 Nov 2026 |

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 56 | 31 | 6 | 13 | 2 |
+| 57 | 32 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -58,6 +58,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [LangExtract](https://github.com/google/langextract) (Google) | [#669 - Skip repeated ungrounded extractions when merging passes](https://github.com/google/langextract/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
+| [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | 🟡 In review | 7 Dec 2026 |
 | [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[]](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | 🟡 In review | 7 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 50 | 25 | 6 | 13 | 2 |
+| 51 | 26 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -57,6 +57,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Bedrock AgentCore SDK](https://github.com/aws/bedrock-agentcore-sdk-python) (Amazon) | [#774 - fix(memory): default include_parent_branches to False in MemorySession.get_last_k_turns](https://github.com/aws/bedrock-agentcore-sdk-python/pull/774) | 🟡 In review | 4 Dec 2026 |
 | [LangExtract](https://github.com/google/langextract) (Google) | [#669 - Skip repeated ungrounded extractions when merging passes](https://github.com/google/langextract/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |
+| [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
 | [krkn-hub](https://github.com/krkn-chaos/krkn-hub) (CNCF) | [#433 - docs: fix remaining ~kubeconfig mount paths and TELEMTRY typo](https://github.com/krkn-chaos/krkn-hub/pull/433) | 🟣 Merged 2 Dec 2026 | 2 Dec 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |

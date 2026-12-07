@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 59 | 33 | 6 | 13 | 2 |
+| 59 | 32 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -38,7 +38,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138737 - Alerting: retry file provisioning on optimistic-lock conflicts](https://github.com/grafana/grafana/pull/138737) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🟣 Merged via [#139445](https://github.com/grafana/grafana/pull/139445) (my 6 commits, authorship kept; merge commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)) | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔷 Superseded: a maintainer landed the same fix in [#139028](https://github.com/grafana/grafana/pull/139028) (merge commit [4c7141f](https://github.com/grafana/grafana/commit/4c7141f0ad146b0d7d92c044f04549d615940a96)). Not counted in Merged | 24 Nov 2026 |
-| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🟡 In review | 25 Nov 2026 |
+| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🔴 Closed (maintainers closed the linked issue as intended behavior) | 25 Nov 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#357 - Remove the unused semver dev dependency from the ECharts package](https://github.com/grafana/dataviz/pull/357) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) (CNCF) | [#1758 - fix(other-vpol/check-nvidia-gpu): check image exemptions against exceptions.allowedImages](https://github.com/kyverno/policies/pull/1758) | 🟢 Approved by MaxRink (human; not merged) | 23 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) (CNCF) | [#1759 - fix(other-vpol/block-large-images): check image exemptions against exceptions.allowedImages](https://github.com/kyverno/policies/pull/1759) | 🔴 Closed (duplicate of [#1659](https://github.com/kyverno/policies/pull/1659), which was opened first) | 23 Nov 2026 |

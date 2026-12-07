@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 58 | 32 | 6 | 13 | 2 |
+| 59 | 33 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#280 - Treat Ctrl+C during login as a cancel](https://github.com/microsoft/FreeHand/pull/280) | 🟡 In review | 7 Dec 2026 |
 | [Microsoft FLAML](https://github.com/microsoft/FLAML) | [#1679 - Preserve SVC random state during sklearn cloning](https://github.com/microsoft/FLAML/pull/1679) | 🟣 Merged 4 Dec 2026 | 29 Nov 2026 |
 | [Netflix Archaius](https://github.com/Netflix/archaius) | [#777 - Return JDBC polling snapshots](https://github.com/Netflix/archaius/pull/777) | In review | 28 Nov 2026 |
 | [Vercel serve-handler](https://github.com/vercel/serve-handler) | [#246 - Close source streams after interrupted responses](https://github.com/vercel/serve-handler/pull/246) | In review | 27 Nov 2026 |

@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 72 | 45 | 6 | 13 | 2 |
+| 73 | 46 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#745 - chore: offer pip install from PyPI in the bug report's install dropdown](https://github.com/NVIDIA/cudaq-pulse/pull/745) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#743 - tests: cover tools/check-native-exports.py, and name --samples in its usage](https://github.com/NVIDIA/cudaq-pulse/pull/743) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#742 - docs: list pulse-broadcast-lines, pulse-run-out-loops and pulse-frame-changes on the MLIR Passes page](https://github.com/NVIDIA/cudaq-pulse/pull/742) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#741 - docs: name coupling lines and move lines in the glossary's line entry](https://github.com/NVIDIA/cudaq-pulse/pull/741) | 🟡 In review | 8 Dec 2026 |

@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 66 | 39 | 6 | 13 | 2 |
+| 67 | 40 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#738 - docs: state the custom_samples sample limit, 252 or 250 at a controller's own rate](https://github.com/NVIDIA/cudaq-pulse/pull/738) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟡 In review | 8 Dec 2026 |

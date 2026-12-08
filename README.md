@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 70 | 43 | 6 | 13 | 2 |
+| 71 | 44 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#742 - docs: list pulse-broadcast-lines, pulse-run-out-loops and pulse-frame-changes on the MLIR Passes page](https://github.com/NVIDIA/cudaq-pulse/pull/742) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#741 - docs: name coupling lines and move lines in the glossary's line entry](https://github.com/NVIDIA/cudaq-pulse/pull/741) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#740 - docs: document min_feedback_cycles and the loop fields of summary()](https://github.com/NVIDIA/cudaq-pulse/pull/740) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#739 - docs: give waveform arithmetic the duration rule and an Example](https://github.com/NVIDIA/cudaq-pulse/pull/739) | 🟡 In review | 8 Dec 2026 |

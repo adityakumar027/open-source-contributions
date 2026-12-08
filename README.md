@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 61 | 34 | 6 | 13 | 2 |
+| 62 | 35 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#733 - backends: raise InvalidTypeError when unregister gets a name that is not a str](https://github.com/NVIDIA/cudaq-pulse/pull/733) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#732 - doctor --setup-editor: handle a mypy or ruff table header with a comment, spaces or dotted keys](https://github.com/NVIDIA/cudaq-pulse/pull/732) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#730 - doctor: say "1 qudit" in the --system summary](https://github.com/NVIDIA/cudaq-pulse/pull/730) | 🟡 In review | 8 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#280 - Treat Ctrl+C during login as a cancel](https://github.com/microsoft/FreeHand/pull/280) | 🟡 In review | 7 Dec 2026 |

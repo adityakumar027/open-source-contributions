@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 76 | 33 | 7 | 26 | 2 |
+| 76 | 31 | 8 | 27 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -63,7 +63,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37151 - fix(search-backend-module-elasticsearch): set minimum_should_match when filters are present](https://github.com/backstage/backstage/pull/37151) | 🟢 Approved by AmbrishRamachandiran (human; not merged) | 26 Nov 2026 |
 | [Argo CD](https://github.com/argoproj/argo-cd) (CNCF) | [#31363 - Revert enable auto-sync checkbox when confirmation is cancelled](https://github.com/argoproj/argo-cd/pull/31363) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
-| [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
+| [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟢 Approved, awaiting merge | 30 Nov 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟢 Approved (human), awaiting merge | 2 Dec 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1412 - fix: validate old and new upstream packages on v1alpha2 upgrade](https://github.com/kptdev/porch/pull/1412) | 🟣 Merged 4 Dec 2026 | 3 Dec 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
@@ -77,7 +77,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#4969 - FIX: keep BidiSwapConverter from moving a space to the end of a line](https://github.com/microsoft/PyRIT/pull/4969) | 🔴 Closed (maintainer waiting for the issue reporter's own PR) | 7 Dec 2026 |
-| [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | 🟡 In review | 7 Dec 2026 |
+| [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | ✅ Merged 8 Dec 2026 | 7 Dec 2026 |
 | [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[]](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | 🟡 In review | 7 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |

@@ -6,28 +6,28 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 75 | 47 | 7 | 13 | 2 |
+| 75 | 35 | 7 | 23 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#747 - viz: label the timeline's rows with each line's role and qudit, in line order](https://github.com/NVIDIA/cudaq-pulse/pull/747) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#746 - ci: run the challenge tests on a pull request that changes a challenge](https://github.com/NVIDIA/cudaq-pulse/pull/746) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#745 - chore: offer pip install from PyPI in the bug report's install dropdown](https://github.com/NVIDIA/cudaq-pulse/pull/745) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#743 - tests: cover tools/check-native-exports.py, and name --samples in its usage](https://github.com/NVIDIA/cudaq-pulse/pull/743) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#742 - docs: list pulse-broadcast-lines, pulse-run-out-loops and pulse-frame-changes on the MLIR Passes page](https://github.com/NVIDIA/cudaq-pulse/pull/742) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#741 - docs: name coupling lines and move lines in the glossary's line entry](https://github.com/NVIDIA/cudaq-pulse/pull/741) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#740 - docs: document min_feedback_cycles and the loop fields of summary()](https://github.com/NVIDIA/cudaq-pulse/pull/740) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#739 - docs: give waveform arithmetic the duration rule and an Example](https://github.com/NVIDIA/cudaq-pulse/pull/739) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#738 - docs: state the custom_samples sample limit, 252 or 250 at a controller's own rate](https://github.com/NVIDIA/cudaq-pulse/pull/738) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#746 - ci: run the challenge tests on a pull request that changes a challenge](https://github.com/NVIDIA/cudaq-pulse/pull/746) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#745 - chore: offer pip install from PyPI in the bug report's install dropdown](https://github.com/NVIDIA/cudaq-pulse/pull/745) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#743 - tests: cover tools/check-native-exports.py, and name --samples in its usage](https://github.com/NVIDIA/cudaq-pulse/pull/743) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#742 - docs: list pulse-broadcast-lines, pulse-run-out-loops and pulse-frame-changes on the MLIR Passes page](https://github.com/NVIDIA/cudaq-pulse/pull/742) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#741 - docs: name coupling lines and move lines in the glossary's line entry](https://github.com/NVIDIA/cudaq-pulse/pull/741) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#740 - docs: document min_feedback_cycles and the loop fields of summary()](https://github.com/NVIDIA/cudaq-pulse/pull/740) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#739 - docs: give waveform arithmetic the duration rule and an Example](https://github.com/NVIDIA/cudaq-pulse/pull/739) | 🟢 Merged 8 Dec | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#738 - docs: state the custom_samples sample limit, 252 or 250 at a controller's own rate](https://github.com/NVIDIA/cudaq-pulse/pull/738) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🔴 Closed (duplicate) | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#734 - docs: say ParameterStore.set takes whatever float() converts](https://github.com/NVIDIA/cudaq-pulse/pull/734) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#734 - docs: say ParameterStore.set takes whatever float() converts](https://github.com/NVIDIA/cudaq-pulse/pull/734) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#733 - backends: raise InvalidTypeError when unregister gets a name that is not a str](https://github.com/NVIDIA/cudaq-pulse/pull/733) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#732 - doctor --setup-editor: handle a mypy or ruff table header with a comment, spaces or dotted keys](https://github.com/NVIDIA/cudaq-pulse/pull/732) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#730 - doctor: say "1 qudit" in the --system summary](https://github.com/NVIDIA/cudaq-pulse/pull/730) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#732 - doctor --setup-editor: handle a mypy or ruff table header with a comment, spaces or dotted keys](https://github.com/NVIDIA/cudaq-pulse/pull/732) | 🔴 Closed (duplicate) | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#730 - doctor: say "1 qudit" in the --system summary](https://github.com/NVIDIA/cudaq-pulse/pull/730) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#280 - Treat Ctrl+C during login as a cancel](https://github.com/microsoft/FreeHand/pull/280) | 🟡 In review | 7 Dec 2026 |
 | [Microsoft FLAML](https://github.com/microsoft/FLAML) | [#1679 - Preserve SVC random state during sklearn cloning](https://github.com/microsoft/FLAML/pull/1679) | 🟣 Merged 4 Dec 2026 | 29 Nov 2026 |
 | [Netflix Archaius](https://github.com/Netflix/archaius) | [#777 - Return JDBC polling snapshots](https://github.com/Netflix/archaius/pull/777) | In review | 28 Nov 2026 |

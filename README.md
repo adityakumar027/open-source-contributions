@@ -6,14 +6,14 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 76 | 30 | 8 | 28 | 2 |
+| 76 | 29 | 8 | 29 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#5046 - FEAT: Add garak Glitch scenario and glitch-token seeds](https://github.com/microsoft/PyRIT/pull/5046) | 🟡 In review | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#747 - viz: label the timeline's rows with each line's role and qudit, in line order](https://github.com/NVIDIA/cudaq-pulse/pull/747) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#747 - viz: label the timeline's rows with each line's role and qudit, in line order](https://github.com/NVIDIA/cudaq-pulse/pull/747) | ✅ Merged 9 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#746 - ci: run the challenge tests on a pull request that changes a challenge](https://github.com/NVIDIA/cudaq-pulse/pull/746) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#745 - chore: offer pip install from PyPI in the bug report's install dropdown](https://github.com/NVIDIA/cudaq-pulse/pull/745) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#743 - tests: cover tools/check-native-exports.py, and name --samples in its usage](https://github.com/NVIDIA/cudaq-pulse/pull/743) | 🟢 Merged 8 Dec | 8 Dec 2026 |

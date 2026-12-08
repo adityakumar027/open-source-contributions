@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 76 | 31 | 8 | 27 | 2 |
+| 76 | 30 | 8 | 28 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -78,7 +78,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#4969 - FIX: keep BidiSwapConverter from moving a space to the end of a line](https://github.com/microsoft/PyRIT/pull/4969) | 🔴 Closed (maintainer waiting for the issue reporter's own PR) | 7 Dec 2026 |
 | [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | ✅ Merged 8 Dec 2026 | 7 Dec 2026 |
-| [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[]](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | 🟡 In review | 7 Dec 2026 |
+| [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[]](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | ✅ Merged 9 Dec 2026 | 7 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |
 | [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟡 In review | 6 Dec 2026 |

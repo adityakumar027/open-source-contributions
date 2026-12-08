@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 75 | 48 | 6 | 13 | 2 |
+| 75 | 47 | 7 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -63,7 +63,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Argo CD](https://github.com/argoproj/argo-cd) (CNCF) | [#31363 - Revert enable auto-sync checkbox when confirmation is cancelled](https://github.com/argoproj/argo-cd/pull/31363) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
 | [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟡 In review | 30 Nov 2026 |
-| [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟡 In review (changes requested, addressed; awaiting re-review) | 2 Dec 2026 |
+| [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟢 Approved (human), awaiting merge | 2 Dec 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1412 - fix: validate old and new upstream packages on v1alpha2 upgrade](https://github.com/kptdev/porch/pull/1412) | 🟣 Merged 4 Dec 2026 | 3 Dec 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
 | [Netflix VMAF](https://github.com/Netflix/vmaf) (Netflix) | [#1754 - ciede: use BT.709 YCbCr coefficients for the RGB conversion](https://github.com/Netflix/vmaf/pull/1754) | 🟡 In review | 2 Dec 2026 |

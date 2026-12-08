@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 75 | 35 | 7 | 23 | 2 |
+| 75 | 33 | 7 | 25 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -23,9 +23,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#738 - docs: state the custom_samples sample limit, 252 or 250 at a controller's own rate](https://github.com/NVIDIA/cudaq-pulse/pull/738) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🔴 Closed (duplicate) | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#734 - docs: say ParameterStore.set takes whatever float() converts](https://github.com/NVIDIA/cudaq-pulse/pull/734) | 🟢 Merged 8 Dec | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#733 - backends: raise InvalidTypeError when unregister gets a name that is not a str](https://github.com/NVIDIA/cudaq-pulse/pull/733) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#733 - backends: raise InvalidTypeError when unregister gets a name that is not a str](https://github.com/NVIDIA/cudaq-pulse/pull/733) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#732 - doctor --setup-editor: handle a mypy or ruff table header with a comment, spaces or dotted keys](https://github.com/NVIDIA/cudaq-pulse/pull/732) | 🔴 Closed (duplicate) | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#730 - doctor: say "1 qudit" in the --system summary](https://github.com/NVIDIA/cudaq-pulse/pull/730) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#280 - Treat Ctrl+C during login as a cancel](https://github.com/microsoft/FreeHand/pull/280) | 🟡 In review | 7 Dec 2026 |

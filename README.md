@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 65 | 38 | 6 | 13 | 2 |
+| 66 | 39 | 6 | 13 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#734 - docs: say ParameterStore.set takes whatever float() converts](https://github.com/NVIDIA/cudaq-pulse/pull/734) | 🟡 In review | 8 Dec 2026 |

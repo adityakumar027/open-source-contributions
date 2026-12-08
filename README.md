@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 76 | 34 | 7 | 25 | 2 |
+| 76 | 33 | 7 | 26 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -22,7 +22,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#740 - docs: document min_feedback_cycles and the loop fields of summary()](https://github.com/NVIDIA/cudaq-pulse/pull/740) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#739 - docs: give waveform arithmetic the duration rule and an Example](https://github.com/NVIDIA/cudaq-pulse/pull/739) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#738 - docs: state the custom_samples sample limit, 252 or 250 at a controller's own rate](https://github.com/NVIDIA/cudaq-pulse/pull/738) | 🟢 Merged 8 Dec | 8 Dec 2026 |
-| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | 🟡 In review | 8 Dec 2026 |
+| [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#737 - classical: refuse a simulate/emulate handler key the program does not call](https://github.com/NVIDIA/cudaq-pulse/pull/737) | ✅ Merged 8 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#736 - backends: call a registered factory without holding the registry lock](https://github.com/NVIDIA/cudaq-pulse/pull/736) | 🔴 Closed (duplicate) | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#735 - errors: raise InvalidValueError for unresolved float parameters in export_to_controller and mlir](https://github.com/NVIDIA/cudaq-pulse/pull/735) | 🟢 Merged 8 Dec | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#734 - docs: say ParameterStore.set takes whatever float() converts](https://github.com/NVIDIA/cudaq-pulse/pull/734) | 🟢 Merged 8 Dec | 8 Dec 2026 |

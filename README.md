@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 76 | 29 | 8 | 29 | 2 |
+| 77 | 30 | 8 | 29 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3011 - Use agentcore dev for local server invocation in scaffold READMEs](https://github.com/aws/agentcore-cli/pull/3011) | 🟡 In review | Dec 9 |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#5046 - FEAT: Add garak Glitch scenario and glitch-token seeds](https://github.com/microsoft/PyRIT/pull/5046) | 🟡 In review | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#747 - viz: label the timeline's rows with each line's role and qudit, in line order](https://github.com/NVIDIA/cudaq-pulse/pull/747) | ✅ Merged 9 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#746 - ci: run the challenge tests on a pull request that changes a challenge](https://github.com/NVIDIA/cudaq-pulse/pull/746) | 🟢 Merged 8 Dec | 8 Dec 2026 |

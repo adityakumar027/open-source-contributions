@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 87 | 37 | 9 | 30 | 2 |
+| 88 | 38 | 9 | 30 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7909 - Fix: keep a parameter's enum when several if branches declare it](https://github.com/kubevela/kubevela/pull/7909) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3012 - Document non-interactive creation paths in help and name conflicting flags](https://github.com/aws/agentcore-cli/pull/3012) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3011 - Use agentcore dev for local server invocation in scaffold READMEs](https://github.com/aws/agentcore-cli/pull/3011) | 🟡 In review | 9 Dec 2026 |
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10554 - otelconf: best-effort host ID detection in the host resource detector](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10554) | 🟡 In review | 9 Dec 2026 |

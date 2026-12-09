@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 88 | 38 | 9 | 30 | 2 |
+| 88 | 37 | 10 | 30 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -46,7 +46,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |
 | [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟡 In review | 6 Dec 2026 |
 | [AWS Session Manager Plugin](https://github.com/aws/session-manager-plugin) (Amazon) | [#166 - Trim the saved stty state so the terminal is restored on exit](https://github.com/aws/session-manager-plugin/pull/166) | 🟡 In review | 6 Dec 2026 |
-| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#470 - feat(evaluator): cover fractional shorthand with an empty targeting key](https://github.com/open-feature/flagd-testbed/pull/470) | 🟡 In review | 5 Dec 2026 |
+| [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#470 - feat(evaluator): cover fractional shorthand with an empty targeting key](https://github.com/open-feature/flagd-testbed/pull/470) | 🟢 Approved by aepfli (human; not merged) | 5 Dec 2026 |
 | [Bedrock AgentCore SDK](https://github.com/aws/bedrock-agentcore-sdk-python) (Amazon) | [#774 - fix(memory): default include_parent_branches to False in MemorySession.get_last_k_turns](https://github.com/aws/bedrock-agentcore-sdk-python/pull/774) | 🟡 In review | 4 Dec 2026 |
 | [LangExtract](https://github.com/google/langextract) (Google) | [#669 - Skip repeated ungrounded extractions when merging passes](https://github.com/google/langextract/pull/669) | 🟡 In review | 4 Dec 2026 |
 | [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |

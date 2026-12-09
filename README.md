@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 88 | 37 | 9 | 31 | 2 |
+| 89 | 38 | 9 | 31 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Dataviz](https://github.com/grafana/dataviz) (Grafana) | [#685 - check the pinned heatmap tooltip after the pointer leaves the cell](https://github.com/grafana/dataviz/pull/685) | 🟡 In review | Dec 10 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7909 - Fix: keep a parameter's enum when several if branches declare it](https://github.com/kubevela/kubevela/pull/7909) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3012 - Document non-interactive creation paths in help and name conflicting flags](https://github.com/aws/agentcore-cli/pull/3012) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3011 - Use agentcore dev for local server invocation in scaffold READMEs](https://github.com/aws/agentcore-cli/pull/3011) | 🟡 In review | 9 Dec 2026 |

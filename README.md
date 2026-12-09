@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 88 | 37 | 10 | 30 | 2 |
+| 88 | 37 | 9 | 31 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -37,7 +37,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#4969 - FIX: keep BidiSwapConverter from moving a space to the end of a line](https://github.com/microsoft/PyRIT/pull/4969) | 🔴 Closed (maintainer waiting for the issue reporter's own PR) | 7 Dec 2026 |
 | [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | 🟣 Merged 8 Dec 2026 | 7 Dec 2026 |
 | [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[]](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | 🟣 Merged 9 Dec 2026 | 7 Dec 2026 |
-| [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10537 - docs: describe detectors/ibmcloud/vpc in its README](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10537) | 🟢 Approved by MrAlias, dmathieu (human; not merged) | 7 Dec 2026 |
+| [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10537 - docs: describe detectors/ibmcloud/vpc in its README](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10537) | 🟣 Merged 9 Dec 2026 | 7 Dec 2026 |
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10536 - docs: describe detectors/ibmcloud/classic in its README](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10536) | 🟣 Merged 8 Dec 2026 | 7 Dec 2026 |
 | [OSCAL Compass C2P](https://github.com/oscal-compass/compliance-to-policy-go) (CNCF) | [#327 - chore: add issue and pull request templates](https://github.com/oscal-compass/compliance-to-policy-go/pull/327) | 🟡 In review | 7 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#203 - feat(ofrep): add a request timeout and read OFREP_* environment variables](https://github.com/open-feature/rust-sdk-contrib/pull/203) | 🟡 In review | 7 Dec 2026 |

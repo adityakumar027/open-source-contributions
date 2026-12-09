@@ -6,13 +6,14 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 89 | 38 | 9 | 31 | 2 |
+| 90 | 37 | 9 | 33 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
-| [Dataviz](https://github.com/grafana/dataviz) (Grafana) | [#685 - check the pinned heatmap tooltip after the pointer leaves the cell](https://github.com/grafana/dataviz/pull/685) | 🟡 In review | Dec 10 2026 |
+| [AzCLIPS](https://github.com/Azure/azclips) (Azure) | [#1584 - stamp the user-agent handler on subscription discovery requests](https://github.com/Azure/azclips/pull/1584) | 🟡 In review | Dec 10 2026 |
+| [Dataviz](https://github.com/grafana/dataviz) (Grafana) | [#685 - check the pinned heatmap tooltip after the pointer leaves the cell](https://github.com/grafana/dataviz/pull/685) | 🟣 Merged 10 Dec 2026 | Dec 10 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7909 - Fix: keep a parameter's enum when several if branches declare it](https://github.com/kubevela/kubevela/pull/7909) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3012 - Document non-interactive creation paths in help and name conflicting flags](https://github.com/aws/agentcore-cli/pull/3012) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3011 - Use agentcore dev for local server invocation in scaffold READMEs](https://github.com/aws/agentcore-cli/pull/3011) | 🟡 In review | 9 Dec 2026 |
@@ -80,7 +81,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#455 - Check unchanged flags are absent from change events](https://github.com/open-feature/flagd-testbed/pull/455) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#456 - Add fractional float integer-boundary cases](https://github.com/open-feature/flagd-testbed/pull/456) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
 | [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel) | [#14894 - Handle empty Postgres membership filters](https://github.com/microsoft/semantic-kernel/pull/14894) | 🟡 In review | 26 Nov 2026 |
-| [Microsoft](https://github.com/microsoft/vscode-pylint) | [#946 - Update minimizer override for newer webpack](https://github.com/microsoft/vscode-pylint/pull/946) | 🟡 In review | 26 Nov 2026 |
+| [Microsoft](https://github.com/microsoft/vscode-pylint) | [#946 - Update minimizer override for newer webpack](https://github.com/microsoft/vscode-pylint/pull/946) | 🟣 Merged 10 Dec 2026 | 26 Nov 2026 |
 | [Vercel](https://github.com/vercel/repository-dispatch) | [#24 - Retry workflow job visibility lookups](https://github.com/vercel/repository-dispatch/pull/24) | 🟡 In review | 26 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37151 - fix(search-backend-module-elasticsearch): set minimum_should_match when filters are present](https://github.com/backstage/backstage/pull/37151) | 🟢 Approved by AmbrishRamachandiran (human; not merged) | 26 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37165 - fix(scaffolder-backend): deliver completion events once per connection](https://github.com/backstage/backstage/pull/37165) | 📝 Draft (CI green; awaiting ready-PR slot) | 26 Nov 2026 |

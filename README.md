@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 93 | 39 | 9 | 34 | 2 |
+| 93 | 38 | 10 | 34 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -47,7 +47,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [OSCAL Compass C2P](https://github.com/oscal-compass/compliance-to-policy-go) (CNCF) | [#327 - chore: add issue and pull request templates](https://github.com/oscal-compass/compliance-to-policy-go/pull/327) | 🟡 In review | 7 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#203 - feat(ofrep)!: add a request timeout and read OFREP_* environment variables](https://github.com/open-feature/rust-sdk-contrib/pull/203) | 🟣 Merged 10 Dec 2026 | 7 Dec 2026 |
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
-| [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟡 In review | 6 Dec 2026 |
+| [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟢 Approved by sindhuvy (human; not merged) | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |
 | [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟡 In review | 6 Dec 2026 |
 | [AWS Session Manager Plugin](https://github.com/aws/session-manager-plugin) (Amazon) | [#166 - Trim the saved stty state so the terminal is restored on exit](https://github.com/aws/session-manager-plugin/pull/166) | 🟡 In review | 6 Dec 2026 |

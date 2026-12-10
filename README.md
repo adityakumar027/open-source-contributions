@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 93 | 39 | 10 | 33 | 2 |
+| 93 | 39 | 9 | 34 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -45,7 +45,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10537 - docs: describe detectors/ibmcloud/vpc in its README](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10537) | 🟣 Merged 9 Dec 2026 | 7 Dec 2026 |
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10536 - docs: describe detectors/ibmcloud/classic in its README](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10536) | 🟣 Merged 8 Dec 2026 | 7 Dec 2026 |
 | [OSCAL Compass C2P](https://github.com/oscal-compass/compliance-to-policy-go) (CNCF) | [#327 - chore: add issue and pull request templates](https://github.com/oscal-compass/compliance-to-policy-go/pull/327) | 🟡 In review | 7 Dec 2026 |
-| [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#203 - feat(ofrep)!: add a request timeout and read OFREP_* environment variables](https://github.com/open-feature/rust-sdk-contrib/pull/203) | 🟢 Approved by erenatas (human; not merged) | 7 Dec 2026 |
+| [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#203 - feat(ofrep)!: add a request timeout and read OFREP_* environment variables](https://github.com/open-feature/rust-sdk-contrib/pull/203) | 🟣 Merged 10 Dec 2026 | 7 Dec 2026 |
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟡 In review | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |

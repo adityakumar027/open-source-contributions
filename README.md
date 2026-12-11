@@ -6,13 +6,15 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 96 | 36 | 10 | 37 | 2 |
+| 98 | 38 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [Adyen agent-marketplace](https://github.com/Adyen/agent-marketplace) (Adyen) | [#1183 - bind archive-digest bullet 3 and assert collection manifest compactness](https://github.com/Adyen/agent-marketplace/pull/1183) | 🟡 In review | 11 Dec 2026 |
+| [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7976 - Fix: give a field one copy per combination of several discriminators](https://github.com/kubevela/kubevela/pull/7976) | 🟡 In review | 11 Dec 2026 |
+| [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7975 - Fix: rename the narrowed-enum helper that shadows a test helper](https://github.com/kubevela/kubevela/pull/7975) | 🟡 In review | 11 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7949 - Fix: keep the choices of an enum narrowed inside an if body](https://github.com/kubevela/kubevela/pull/7949) | 🟣 Merged 11 Dec 2026 | 11 Dec 2026 |
 | [Kubernetes SIGs Kubespray](https://github.com/kubernetes-sigs/kubespray) (Kubernetes) | [#13864 - Raise the logind inhibit delay so kubelet can start its node shutdown manager](https://github.com/kubernetes-sigs/kubespray/pull/13864) | 🔴 Closed (maintainer closed it as AI-generated and untested: stray .ansible/.lock in the diff, wrong role style, logind reload fails on Ubuntu 22.04 and Debian 12) | 11 Dec 2026 |
 | [Knative Serving](https://github.com/knative/serving) (Knative) | [#16905 - Disable the OpenTelemetry SDK cardinality limit](https://github.com/knative/serving/pull/16905) | 🟡 In review | Dec 10 2026 |

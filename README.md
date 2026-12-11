@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 94 | 38 | 10 | 34 | 2 |
+| 94 | 36 | 10 | 36 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -14,7 +14,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | :--- | :--- | :--- | :--- |
 | [Adyen agent-marketplace](https://github.com/Adyen/agent-marketplace) (Adyen) | [#1183 - bind archive-digest bullet 3 and assert collection manifest compactness](https://github.com/Adyen/agent-marketplace/pull/1183) | 🟡 In review | 11 Dec 2026 |
 | [Knative Serving](https://github.com/knative/serving) (Knative) | [#16905 - Disable the OpenTelemetry SDK cardinality limit](https://github.com/knative/serving/pull/16905) | 🟡 In review | Dec 10 2026 |
-| [OPA](https://github.com/open-policy-agent/opa) (Open Policy Agent) | [#9751 - check the type of the cty header and iss claim in the JWT built-ins](https://github.com/open-policy-agent/opa/pull/9751) | 🟡 In review | Dec 10 2026 |
+| [OPA](https://github.com/open-policy-agent/opa) (Open Policy Agent) | [#9751 - check the type of the cty header and iss claim in the JWT built-ins](https://github.com/open-policy-agent/opa/pull/9751) | 🟣 Merged 11 Dec 2026 | Dec 10 2026 |
 | [AzCLIPS](https://github.com/Azure/azclips) (Azure) | [#1584 - stamp the user-agent handler on subscription discovery requests](https://github.com/Azure/azclips/pull/1584) | 🟡 In review | Dec 10 2026 |
 | [Dataviz](https://github.com/grafana/dataviz) (Grafana) | [#685 - check the pinned heatmap tooltip after the pointer leaves the cell](https://github.com/grafana/dataviz/pull/685) | 🟣 Merged 10 Dec 2026 | Dec 10 2026 |
 | [KubeVela catalog](https://github.com/kubevela/catalog) (CNCF) | [#882 - move ocm-hub-control-plane, istio and kruise off deprecated definitions](https://github.com/kubevela/catalog/pull/882) | 🟡 In review | 10 Dec 2026 |
@@ -55,7 +55,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#470 - feat(evaluator): cover fractional shorthand with an empty targeting key](https://github.com/open-feature/flagd-testbed/pull/470) | 🟢 Approved by aepfli (human; not merged) | 5 Dec 2026 |
 | [Bedrock AgentCore SDK](https://github.com/aws/bedrock-agentcore-sdk-python) (Amazon) | [#774 - fix(memory): default include_parent_branches to False in MemorySession.get_last_k_turns](https://github.com/aws/bedrock-agentcore-sdk-python/pull/774) | 🟡 In review | 4 Dec 2026 |
 | [LangExtract](https://github.com/google/langextract) (Google) | [#669 - Skip repeated ungrounded extractions when merging passes](https://github.com/google/langextract/pull/669) | 🟡 In review | 4 Dec 2026 |
-| [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟡 In review | 4 Dec 2026 |
+| [Cloud SQL Node.js Connector](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector) (Google) | [#669 - fix: handle failed background refresh after close](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) | 🟣 Merged 11 Dec 2026 | 4 Dec 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1412 - fix: validate old and new upstream packages on v1alpha2 upgrade](https://github.com/kptdev/porch/pull/1412) | 🟣 Merged 4 Dec 2026 | 3 Dec 2026 |
 | [Netflix Photon](https://github.com/Netflix/photon) (Netflix) | [#426 - Validate RGBAComponents order in J2CLayout](https://github.com/Netflix/photon/pull/426) | 🟡 In review | 3 Dec 2026 |
 | [AWS CLI](https://github.com/aws/aws-cli) (Amazon) | [#11019 - Fix table output for lists that mix a scalar and a dict](https://github.com/aws/aws-cli/pull/11019) | 🟡 In review | 3 Dec 2026 |

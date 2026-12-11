@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 93 | 37 | 10 | 34 | 2 |
+| 94 | 38 | 10 | 34 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Adyen agent-marketplace](https://github.com/Adyen/agent-marketplace) (Adyen) | [#1183 - bind archive-digest bullet 3 and assert collection manifest compactness](https://github.com/Adyen/agent-marketplace/pull/1183) | 🟡 In review | 11 Dec 2026 |
 | [Knative Serving](https://github.com/knative/serving) (Knative) | [#16905 - Disable the OpenTelemetry SDK cardinality limit](https://github.com/knative/serving/pull/16905) | 🟡 In review | Dec 10 2026 |
 | [OPA](https://github.com/open-policy-agent/opa) (Open Policy Agent) | [#9751 - check the type of the cty header and iss claim in the JWT built-ins](https://github.com/open-policy-agent/opa/pull/9751) | 🟡 In review | Dec 10 2026 |
 | [AzCLIPS](https://github.com/Azure/azclips) (Azure) | [#1584 - stamp the user-agent handler on subscription discovery requests](https://github.com/Azure/azclips/pull/1584) | 🟡 In review | Dec 10 2026 |

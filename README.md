@@ -6,7 +6,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 101 | 41 | 10 | 37 | 2 |
+| 101 | 40 | 10 | 37 | 2 |
+
+GitHub counts every pull request on the account: 126 in total, 60 merged. The 25 this page leaves out are on my own repositories (portfolio, portfolio-v2, localrepo, ax), so the contributions tracked here are the 101 above.
 
 ## 🔀 Pull Requests
 
@@ -98,10 +100,10 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37165 - fix(scaffolder-backend): deliver completion events once per connection](https://github.com/backstage/backstage/pull/37165) | 📝 Draft (CI green; awaiting ready-PR slot) | 26 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37166 - fix(scaffolder-backend): tie cancellation watcher to worker lifecycle](https://github.com/backstage/backstage/pull/37166) | 📝 Draft (CI green; awaiting ready-PR slot) | 26 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🔴 Closed (maintainers closed the linked issue as intended behavior) | 25 Nov 2026 |
-| [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37112 - cli-module-lint: resolve eslint and globby for repo lint workers from the module](https://github.com/backstage/backstage/pull/37112) | 🟡 In review | 24 Nov 2026 |
+| [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37112 - cli-module-lint: resolve eslint and globby for repo lint workers from the module](https://github.com/backstage/backstage/pull/37112) | 🟣 Merged 13 Dec 2026 | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138730 - Alerting: clean up state of rules deleted before the scheduler’s first tick](https://github.com/grafana/grafana/pull/138730) | 🟡 In review | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138737 - Alerting: retry file provisioning on optimistic-lock conflicts](https://github.com/grafana/grafana/pull/138737) | 🟡 In review | 24 Nov 2026 |
-| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🟣 Merged 24 Nov 2026 (via [#139445](https://github.com/grafana/grafana/pull/139445)) | 24 Nov 2026 |
+| [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138752 - Live: start datasource streams only after the subscribe reply is sent](https://github.com/grafana/grafana/pull/138752) | 🔷 Superseded (landed via [#139445](https://github.com/grafana/grafana/pull/139445); not counted as merged) | 24 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔷 Superseded (not counted as merged) | 24 Nov 2026 |
 | [Drone Tasking Manager](https://github.com/hotosm/drone-tm) (HOT) | [#938 - feat(flight-planner): add Potensic Eve (iOS) waypoints.json output](https://github.com/hotosm/drone-tm/pull/938) | 🟡 In review | 24 Nov 2026 |
 | [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37096 - gitlab:group:ensureExists: support GitLab user namespaces](https://github.com/backstage/backstage/pull/37096) | 🔴 Closed (duplicate of [#36876](https://github.com/backstage/backstage/pull/36876)) | 23 Nov 2026 |
@@ -172,7 +174,7 @@ Fixes [#138611](https://github.com/grafana/grafana/issues/138611). A rule delete
 Fixes [#138729](https://github.com/grafana/grafana/issues/138729). Concurrent file-provisioning reloads on HA replicas could hit an optimistic-lock version conflict and fail the whole reload with a 500. The provisioner now retries rule operations up to 3 times on `ErrOptimisticLock`, re-fetching the rule for a fresh version each attempt, with 3 new tests.
 
 ### Grafana #138752
-Merged via #139445 on 2 Dec 2026 (my 6 commits, authorship kept): reviewer ryantxu moved the six original commits unchanged, with my authorship credited, into [#139445](https://github.com/grafana/grafana/pull/139445) - an in-repo branch so full CI could run with added integration and unit tests - and merged it there (commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). The fix is in main.
+Landed via #139445 on 2 Dec 2026, not counted as merged here (my 6 commits, authorship kept): reviewer ryantxu moved the six original commits unchanged, with my authorship credited, into [#139445](https://github.com/grafana/grafana/pull/139445) - an in-repo branch so full CI could run with added integration and unit tests - and merged it there (commit [0a5b05c](https://github.com/grafana/grafana/commit/0a5b05c4180e34f4cd076d0d2e2ecf85e7caf682)). The fix is in main.
 
 Fixes [#138739](https://github.com/grafana/grafana/issues/138739). A datasource stream could publish its whole result before the client’s subscription completed; those publications are dropped and the search list loads forever. The stream now starts only after the subscribe reply is written, via centrifuge’s `SubscriptionReady`. Includes 2 new dispatcher tests.
 
@@ -185,6 +187,8 @@ Fixes [#138782](https://github.com/grafana/grafana/issues/138782). With `plugins
 Fixes [#138878](https://github.com/grafana/grafana/issues/138878). A browser holding a stale session cookie whose token no longer exists in the database falls back to anonymous access as expected, but `errorLogFunc` logged "Failed to authenticate request" at warn on every request. `auth.ErrUserTokenNotFound` (including wrapped forms) now logs at debug; all other errors stay at warn. Adds `TestService_ErrorLogFunc` covering direct, wrapped, and default cases.
 
 ### Backstage #37112
+Merged 12 Dec 2026 UTC, 13 Dec in IST.
+
 Part of [#37107](https://github.com/backstage/backstage/issues/37107). `repo lint` workers are eval'd `Worker` threads whose `require` resolves from the current directory, so they failed with strict `node_modules` layouts like pnpm's isolated linker. The parent now resolves `eslint` and `globby` via `require.resolve` and passes the paths to the worker. Split with the issue author, who keeps the `eslint-factory` part.
 
 ### Backstage #37104

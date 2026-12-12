@@ -8,8 +8,6 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | :---: | :---: | :---: | :---: | :---: |
 | 101 | 40 | 10 | 37 | 2 |
 
-GitHub counts every pull request on the account: 126 in total, 60 merged. The 25 this page leaves out are on my own repositories (portfolio, portfolio-v2, localrepo, ax), so the contributions tracked here are the 101 above.
-
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |

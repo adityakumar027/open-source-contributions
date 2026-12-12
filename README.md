@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 98 | 38 | 10 | 37 | 2 |
+| 99 | 39 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [KubeVela catalog](https://github.com/kubevela/catalog) (CNCF) | [#885 - register Grafana with a namespaced Secret](https://github.com/kubevela/catalog/pull/885) | 🟡 In review | 12 Dec 2026 |
 | [Adyen agent-marketplace](https://github.com/Adyen/agent-marketplace) (Adyen) | [#1183 - bind archive-digest bullet 3 and assert collection manifest compactness](https://github.com/Adyen/agent-marketplace/pull/1183) | 🟡 In review | 11 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7976 - Fix: give a field one copy per combination of several discriminators](https://github.com/kubevela/kubevela/pull/7976) | 🟡 In review | 11 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7975 - Fix: rename the narrowed-enum helper that shadows a test helper](https://github.com/kubevela/kubevela/pull/7975) | 🟡 In review | 11 Dec 2026 |

@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 100 | 40 | 10 | 37 | 2 |
+| 101 | 41 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#568 - read only the ends of a command's output file](https://github.com/microsoft/FreeHand/pull/568) | 🟡 In review | 12 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#211 - accept flags without a default variant](https://github.com/open-feature/rust-sdk-contrib/pull/211) | 🟡 In review | 12 Dec 2026 |
 | [KubeVela catalog](https://github.com/kubevela/catalog) (CNCF) | [#885 - register Grafana with a namespaced Secret](https://github.com/kubevela/catalog/pull/885) | 🟡 In review | 12 Dec 2026 |
 | [Adyen agent-marketplace](https://github.com/Adyen/agent-marketplace) (Adyen) | [#1183 - bind archive-digest bullet 3 and assert collection manifest compactness](https://github.com/Adyen/agent-marketplace/pull/1183) | 🟡 In review | 11 Dec 2026 |

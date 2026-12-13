@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 105 | 44 | 10 | 37 | 2 |
+| 106 | 45 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8010 - render any Format template, and escape status text](https://github.com/kubevela/kubevela/pull/8010) | 🟡 In review | 13 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19512 - ignore a trailing slash in a routing path_template](https://github.com/googleapis/google-cloud-python/pull/19512) | 🟡 In review | 13 Dec 2026 |
 | [Jaeger](https://github.com/jaegertracing/jaeger) (CNCF) | [#10473 - refuse a predicate where Python needs a truth value](https://github.com/jaegertracing/jaeger/pull/10473) | 🟡 In review | 13 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#823 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/823) | 🟡 In review | 13 Dec 2026 |
@@ -121,6 +122,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### KubeVela #8010
+Fixes [#7897](https://github.com/kubevela/kubevela/issues/7897). `defkit.Format` only handled the exact template `port-%v`, so `Format("svc-%v", port)` generated the literal `"svc-%v"` while the Go side ran `fmt.Sprintf`; any template now renders one `strconv.FormatInt` per `%v`, and a `%v`/argument mismatch stays text. `Status().Format` and `Status().Concat` wrote their text between quotes unescaped, so a backslash, a quote or a control character produced CUE that does not parse; a new `cueEscape` escapes them, with `\uXXXX` for control characters since CUE has no `\x`. Tests parse the generated CUE; the `svc-%v` and backslash cases fail on main. 1533 package tests pass, with the same 5 pre-existing failures with and without the change. Opened 13 Dec 2026.
 
 ### Google Cloud Python #19512
 Fixes [#19467](https://github.com/googleapis/google-cloud-python/issues/19467). AIP-4222 lets a routing `path_template` carry one trailing slash and says it must be ignored, but the gapic-generator split on `/` and kept the empty last segment, so `projects/{parent=*}/` compiled to a pattern ending in `/$` that rejects `projects/p1`; the sample generator produced the same bad value. Both now drop one trailing slash first. Two tests, both fail on main; 696 unit tests pass in `packages/gapic-generator`. Opened 13 Dec 2026.

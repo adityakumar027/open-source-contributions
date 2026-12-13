@@ -6,12 +6,14 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 103 | 42 | 10 | 37 | 2 |
+| 105 | 44 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19512 - ignore a trailing slash in a routing path_template](https://github.com/googleapis/google-cloud-python/pull/19512) | 🟡 In review | 13 Dec 2026 |
+| [Jaeger](https://github.com/jaegertracing/jaeger) (CNCF) | [#10473 - refuse a predicate where Python needs a truth value](https://github.com/jaegertracing/jaeger/pull/10473) | 🟡 In review | 13 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#823 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/823) | 🟡 In review | 13 Dec 2026 |
 | [OpenFeature Rust SDK](https://github.com/open-feature/rust-sdk) (CNCF) | [#209 - expose the provider status on the client and add FATAL](https://github.com/open-feature/rust-sdk/pull/209) | 🟡 In review | 13 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#568 - read only the ends of a command's output file](https://github.com/microsoft/FreeHand/pull/568) | 🟡 In review | 12 Dec 2026 |
@@ -119,6 +121,12 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### Google Cloud Python #19512
+Fixes [#19467](https://github.com/googleapis/google-cloud-python/issues/19467). AIP-4222 lets a routing `path_template` carry one trailing slash and says it must be ignored, but the gapic-generator split on `/` and kept the empty last segment, so `projects/{parent=*}/` compiled to a pattern ending in `/$` that rejects `projects/p1`; the sample generator produced the same bad value. Both now drop one trailing slash first. Two tests, both fail on main; 696 unit tests pass in `packages/gapic-generator`. Opened 13 Dec 2026.
+
+### Jaeger #10473
+Fixes [#10471](https://github.com/jaegertracing/jaeger/issues/10471). In the Python SDK a predicate has no `__bool__`, so `and`, `or`, `not` and chained comparisons kept one half of the filter and dropped the other with no error: `"1s" < span.duration < "2s"` lost the lower bound. `Call.__bool__` now raises a `TypeError` that names the fix: `&`, `|`, `~`, and a range as two comparisons joined with `&`. Tests cover every spelling and fail on main; 127 tests, ruff, format and pyright pass. Opened 13 Dec 2026.
 
 ### Grafana dataViz #823
 Closes [#794](https://github.com/grafana/dataviz/issues/794). On `le` bucket rows the Y axis is a category axis of bucket bounds, and ECharts reads `min` and `max` on a category axis as row numbers, so Y min 2 cut the two lowest buckets and Y max 10 squeezed four rows into the lower 40% of the plot. Core's Heatmap ignores both there and draws every row. `getBinnedHeatmapYAxis` now sets the bounds on the numeric Y axis only, and the parity doc names the bucket-row behavior. New unit tests fail on main and pass here; 26 suites and 679 tests in the affected directories pass, with `tsc --noEmit`, eslint and prettier clean. Opened 13 Dec 2026.

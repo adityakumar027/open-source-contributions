@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 102 | 41 | 10 | 37 | 2 |
+| 103 | 42 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#823 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/823) | 🟡 In review | 13 Dec 2026 |
 | [OpenFeature Rust SDK](https://github.com/open-feature/rust-sdk) (CNCF) | [#209 - expose the provider status on the client and add FATAL](https://github.com/open-feature/rust-sdk/pull/209) | 🟡 In review | 13 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#568 - read only the ends of a command's output file](https://github.com/microsoft/FreeHand/pull/568) | 🟡 In review | 12 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#211 - accept flags without a default variant](https://github.com/open-feature/rust-sdk-contrib/pull/211) | 🟡 In review | 12 Dec 2026 |
@@ -118,6 +119,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### Grafana dataViz #823
+Closes [#794](https://github.com/grafana/dataviz/issues/794). On `le` bucket rows the Y axis is a category axis of bucket bounds, and ECharts reads `min` and `max` on a category axis as row numbers, so Y min 2 cut the two lowest buckets and Y max 10 squeezed four rows into the lower 40% of the plot. Core's Heatmap ignores both there and draws every row. `getBinnedHeatmapYAxis` now sets the bounds on the numeric Y axis only, and the parity doc names the bucket-row behavior. New unit tests fail on main and pass here; 26 suites and 679 tests in the affected directories pass, with `tsc --noEmit`, eslint and prettier clean. Opened 13 Dec 2026.
 
 ### OpenFeature Rust SDK #209
 Closes [#196](https://github.com/open-feature/rust-sdk/issues/196). Requirement 1.7.1 wants the client to expose a provider status accessor with `NOT_READY`, `READY`, `STALE`, `ERROR` and `FATAL` among its values, but the status lived only on the provider and `ProviderStatus` had no `FATAL`. `Client::provider_status()` now returns the status of the bound provider, `ProviderStatus` gains `Fatal`, and `EvaluationErrorCode` gains `ProviderFatal`, which renders as `PROVIDER_FATAL`. Driving the status from provider events still needs #93. 84 library tests, fmt and clippy pass; the two new client tests need the accessor and the variant, so they do not exist on main. Opened 13 Dec 2026.

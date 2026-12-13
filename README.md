@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 101 | 40 | 10 | 37 | 2 |
+| 102 | 41 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [OpenFeature Rust SDK](https://github.com/open-feature/rust-sdk) (CNCF) | [#209 - expose the provider status on the client and add FATAL](https://github.com/open-feature/rust-sdk/pull/209) | 🟡 In review | 13 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#568 - read only the ends of a command's output file](https://github.com/microsoft/FreeHand/pull/568) | 🟡 In review | 12 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#211 - accept flags without a default variant](https://github.com/open-feature/rust-sdk-contrib/pull/211) | 🟡 In review | 12 Dec 2026 |
 | [KubeVela catalog](https://github.com/kubevela/catalog) (CNCF) | [#885 - register Grafana with a namespaced Secret](https://github.com/kubevela/catalog/pull/885) | 🟡 In review | 12 Dec 2026 |
@@ -117,6 +118,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### OpenFeature Rust SDK #209
+Closes [#196](https://github.com/open-feature/rust-sdk/issues/196). Requirement 1.7.1 wants the client to expose a provider status accessor with `NOT_READY`, `READY`, `STALE`, `ERROR` and `FATAL` among its values, but the status lived only on the provider and `ProviderStatus` had no `FATAL`. `Client::provider_status()` now returns the status of the bound provider, `ProviderStatus` gains `Fatal`, and `EvaluationErrorCode` gains `ProviderFatal`, which renders as `PROVIDER_FATAL`. Driving the status from provider events still needs #93. 84 library tests, fmt and clippy pass; the two new client tests need the accessor and the variant, so they do not exist on main. Opened 13 Dec 2026.
 
 ### kpt porch #1410
 Fixes [#897](https://github.com/kptdev/porch/issues/897). `porchctl rpkg init /subdirectory/pkg` worked, but running it again was not caught as already existing, because the name with the leading slash was compared as a plain string against the stored `subdirectory/pkg`. A leading slash is ambiguous when the repository points at a subpath, so package names that start with a slash are now rejected with a clear error, in `ValidatePackagePathOverlap` and the v1alpha2 `rpkg init`/`clone` check; the engine and overlap check also compare the full repo-relative path. Opened 2 Dec 2026; the maintainer asked for changes, addressed, and Catalin-Stratulat-Ericsson approved (human); awaiting merge.

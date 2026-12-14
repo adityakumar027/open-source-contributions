@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 109 | 48 | 10 | 37 | 2 |
+| 110 | 49 | 10 | 37 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8012 - remove stale records as the keeper, not the app user](https://github.com/kubevela/kubevela/pull/8012) | 🟡 In review | 14 Dec 2026 |
 | [Cloudflare Workers OAuth Provider](https://github.com/cloudflare/workers-oauth-provider) (Cloudflare) | [#447 - do not recreate a grant revoked during a refresh](https://github.com/cloudflare/workers-oauth-provider/pull/447) | 🟡 In review | 14 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#384 - make the legacy op HTTP helpers send their request](https://github.com/kubevela/workflow/pull/384) | 🟡 In review | 14 Dec 2026 |
 | [OpenFeature Go SDK](https://github.com/open-feature/go-sdk) (CNCF) | [#699 - restrict event metadata to the values the spec allows](https://github.com/open-feature/go-sdk/pull/699) | 🟡 In review | 14 Dec 2026 |

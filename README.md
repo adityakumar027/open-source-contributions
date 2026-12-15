@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 111 | 48 | 10 | 37 | 2 |
+| 111 | 48 | 9 | 38 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -79,7 +79,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) (Amazon) | [#6619 - fix(train): honor SAGEMAKER_VALIDATE_ROLE in staging bucket check](https://github.com/aws/sagemaker-python-sdk/pull/6619) | 🟡 In review | 3 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#200 - test(flagd-evaluation-engine): cover computed fractional variants](https://github.com/open-feature/rust-sdk-contrib/pull/200) | 🟡 In review | 3 Dec 2026 |
 | [OpenFeature Java SDK Contrib](https://github.com/open-feature/java-sdk-contrib) (CNCF) | [#2001 - fix(flagd-core): treat an empty targeting key as missing in fractional](https://github.com/open-feature/java-sdk-contrib/pull/2001) | 🟡 In review | 3 Dec 2026 |
-| [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟢 Approved by Catalin-Stratulat-Ericsson (human; not merged) | 2 Dec 2026 |
+| [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟣 Merged 15 Dec 2026 | 2 Dec 2026 |
 | [Netflix VMAF](https://github.com/Netflix/vmaf) (Netflix) | [#1754 - ciede: use BT.709 YCbCr coefficients for the RGB conversion](https://github.com/Netflix/vmaf/pull/1754) | 🟡 In review | 2 Dec 2026 |
 | [Netflix concurrency-limits](https://github.com/Netflix/concurrency-limits) (Netflix) | [#246 - Don't let dropped samples set the no-load RTT](https://github.com/Netflix/concurrency-limits/pull/246) | 🟡 In review | 2 Dec 2026 |
 | [Kuadrant dns-operator](https://github.com/Kuadrant/dns-operator) (CNCF) | [#860 - docs: document the endpoint provider](https://github.com/Kuadrant/dns-operator/pull/860) | 🟡 In review | 2 Dec 2026 |
@@ -144,7 +144,7 @@ Closes [#794](https://github.com/grafana/dataviz/issues/794). On `le` bucket row
 Closes [#196](https://github.com/open-feature/rust-sdk/issues/196). Requirement 1.7.1 wants the client to expose a provider status accessor with `NOT_READY`, `READY`, `STALE`, `ERROR` and `FATAL` among its values, but the status lived only on the provider and `ProviderStatus` had no `FATAL`. `Client::provider_status()` now returns the status of the bound provider, `ProviderStatus` gains `Fatal`, and `EvaluationErrorCode` gains `ProviderFatal`, which renders as `PROVIDER_FATAL`. Driving the status from provider events still needs #93. 84 library tests, fmt and clippy pass; the two new client tests need the accessor and the variant, so they do not exist on main. Opened 13 Dec 2026.
 
 ### kpt porch #1410
-Fixes [#897](https://github.com/kptdev/porch/issues/897). `porchctl rpkg init /subdirectory/pkg` worked, but running it again was not caught as already existing, because the name with the leading slash was compared as a plain string against the stored `subdirectory/pkg`. A leading slash is ambiguous when the repository points at a subpath, so package names that start with a slash are now rejected with a clear error, in `ValidatePackagePathOverlap` and the v1alpha2 `rpkg init`/`clone` check; the engine and overlap check also compare the full repo-relative path. Opened 2 Dec 2026; the maintainer asked for changes, addressed, and Catalin-Stratulat-Ericsson approved (human); awaiting merge.
+Fixes [#897](https://github.com/kptdev/porch/issues/897). `porchctl rpkg init /subdirectory/pkg` worked, but running it again was not caught as already existing, because the name with the leading slash was compared as a plain string against the stored `subdirectory/pkg`. A leading slash is ambiguous when the repository points at a subpath, so package names that start with a slash are now rejected with a clear error, in `ValidatePackagePathOverlap` and the v1alpha2 `rpkg init`/`clone` check; the engine and overlap check also compare the full repo-relative path. Opened 2 Dec 2026; the maintainer asked for changes, addressed, approved by Catalin-Stratulat-Ericsson and mozesl-nokia, and merged 15 Dec 2026 in 670dd9f.
 
 ### Netflix VMAF #1754
 Fixes [#1739](https://github.com/Netflix/vmaf/issues/1739). The CIEDE2000 feature read limited-range YCbCr but converted to RGB with analogue-YUV coefficients, so coloured pixels were misread. Switched to the BT.709 YCbCr coefficients; greys unchanged. Added a pure-red unit test and updated the expected score (33.107557 to 33.115989 on the 576x324 pair). Full libvmaf meson suite passes 26/26; python suite and asm builds not run. Opened 2 Dec 2026.

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 111 | 47 | 9 | 39 | 2 |
+| 111 | 46 | 9 | 40 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -39,7 +39,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3012 - Document non-interactive creation paths in help and name conflicting flags](https://github.com/aws/agentcore-cli/pull/3012) | 🟡 In review | 9 Dec 2026 |
 | [AWS/agentcore-cli](https://github.com/aws/agentcore-cli) (BigCo) | [#3011 - Use agentcore dev for local server invocation in scaffold READMEs](https://github.com/aws/agentcore-cli/pull/3011) | 🟡 In review | 9 Dec 2026 |
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10554 - otelconf: best-effort host ID detection in the host resource detector](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10554) | 🟡 In review | 9 Dec 2026 |
-| [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#5046 - FEAT: Add garak Glitch scenario and glitch-token seeds](https://github.com/microsoft/PyRIT/pull/5046) | 🟡 In review | 8 Dec 2026 |
+| [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#5046 - FEAT: Add garak Glitch scenario and glitch-token seeds](https://github.com/microsoft/PyRIT/pull/5046) | 🟣 Merged 16 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#747 - viz: label the timeline's rows with each line's role and qudit, in line order](https://github.com/NVIDIA/cudaq-pulse/pull/747) | 🟣 Merged 9 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#746 - ci: run the challenge tests on a pull request that changes a challenge](https://github.com/NVIDIA/cudaq-pulse/pull/746) | 🟣 Merged 8 Dec 2026 | 8 Dec 2026 |
 | [NVIDIA CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) (NVIDIA) | [#745 - chore: offer pip install from PyPI in the bug report's install dropdown](https://github.com/NVIDIA/cudaq-pulse/pull/745) | 🟣 Merged 8 Dec 2026 | 8 Dec 2026 |
@@ -142,6 +142,9 @@ Closes [#794](https://github.com/grafana/dataviz/issues/794). On `le` bucket row
 
 ### OpenFeature Rust SDK #209
 Closes [#196](https://github.com/open-feature/rust-sdk/issues/196). Requirement 1.7.1 wants the client to expose a provider status accessor with `NOT_READY`, `READY`, `STALE`, `ERROR` and `FATAL` among its values, but the status lived only on the provider and `ProviderStatus` had no `FATAL`. `Client::provider_status()` now returns the status of the bound provider, `ProviderStatus` gains `Fatal`, and `EvaluationErrorCode` gains `ProviderFatal`, which renders as `PROVIDER_FATAL`. Driving the status from provider events still needs #93. 84 library tests, fmt and clippy pass; the two new client tests need the accessor and the variant, so they do not exist on main. Opened 13 Dec 2026.
+
+### Microsoft PyRIT #5046
+Closes [#5035](https://github.com/microsoft/PyRIT/issues/5035). Ports garak's `Glitch` probe as a PyRIT scenario: one `Repeat` technique over `PromptSendingAttack`, with an `OutputMatches`/`Regex` objective that scores a reply only when the glitch token is absent, and 846 literal prompts (141 tokens x 6 templates) generated from garak's list and checked byte-for-byte against `GlitchFull` after a YAML round trip. Both new files carry the garak notice header and provenance entries, and the scanner doc and the dataset doc list `garak_glitch`. Opened 8 Dec 2026; approved by hannahwestra25 and merged 16 Dec 2026 in 2a80b11.
 
 ### Azure WALinuxAgent #3737
 Fixes [#3731](https://github.com/Azure/WALinuxAgent/issues/3731). `waagent -deprovision` and `-deprovision+user` exited 0 even when one of the deprovision actions failed, so an image build could not tell the VM had not been cleaned up. `main()` now exits 1 for those two commands when an action fails, and every other command behaves as before. The new unit test fails on develop and passes with the change, and `tests/test_agent.py` passes (29). Opened 6 Dec 2026; approved by maddieford and nagworld9, and merged 15 Dec 2026 in 6e00cb1.

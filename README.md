@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 111 | 48 | 9 | 38 | 2 |
+| 111 | 47 | 9 | 39 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -67,7 +67,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟢 Approved by sindhuvy (human; not merged) | 6 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |
-| [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟡 In review | 6 Dec 2026 |
+| [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟣 Merged 15 Dec 2026 | 6 Dec 2026 |
 | [AWS Session Manager Plugin](https://github.com/aws/session-manager-plugin) (Amazon) | [#166 - Trim the saved stty state so the terminal is restored on exit](https://github.com/aws/session-manager-plugin/pull/166) | 🟡 In review | 6 Dec 2026 |
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#470 - feat(evaluator): cover fractional shorthand with an empty targeting key](https://github.com/open-feature/flagd-testbed/pull/470) | 🟢 Approved by aepfli (human; not merged) | 5 Dec 2026 |
 | [Bedrock AgentCore SDK](https://github.com/aws/bedrock-agentcore-sdk-python) (Amazon) | [#774 - fix(memory): default include_parent_branches to False in MemorySession.get_last_k_turns](https://github.com/aws/bedrock-agentcore-sdk-python/pull/774) | 🟡 In review | 4 Dec 2026 |
@@ -142,6 +142,9 @@ Closes [#794](https://github.com/grafana/dataviz/issues/794). On `le` bucket row
 
 ### OpenFeature Rust SDK #209
 Closes [#196](https://github.com/open-feature/rust-sdk/issues/196). Requirement 1.7.1 wants the client to expose a provider status accessor with `NOT_READY`, `READY`, `STALE`, `ERROR` and `FATAL` among its values, but the status lived only on the provider and `ProviderStatus` had no `FATAL`. `Client::provider_status()` now returns the status of the bound provider, `ProviderStatus` gains `Fatal`, and `EvaluationErrorCode` gains `ProviderFatal`, which renders as `PROVIDER_FATAL`. Driving the status from provider events still needs #93. 84 library tests, fmt and clippy pass; the two new client tests need the accessor and the variant, so they do not exist on main. Opened 13 Dec 2026.
+
+### Azure WALinuxAgent #3737
+Fixes [#3731](https://github.com/Azure/WALinuxAgent/issues/3731). `waagent -deprovision` and `-deprovision+user` exited 0 even when one of the deprovision actions failed, so an image build could not tell the VM had not been cleaned up. `main()` now exits 1 for those two commands when an action fails, and every other command behaves as before. The new unit test fails on develop and passes with the change, and `tests/test_agent.py` passes (29). Opened 6 Dec 2026; approved by maddieford and nagworld9, and merged 15 Dec 2026 in 6e00cb1.
 
 ### kpt porch #1410
 Fixes [#897](https://github.com/kptdev/porch/issues/897). `porchctl rpkg init /subdirectory/pkg` worked, but running it again was not caught as already existing, because the name with the leading slash was compared as a plain string against the stored `subdirectory/pkg`. A leading slash is ambiguous when the repository points at a subpath, so package names that start with a slash are now rejected with a clear error, in `ValidatePackagePathOverlap` and the v1alpha2 `rpkg init`/`clone` check; the engine and overlap check also compare the full repo-relative path. Opened 2 Dec 2026; the maintainer asked for changes, addressed, approved by Catalin-Stratulat-Ericsson and mozesl-nokia, and merged 15 Dec 2026 in 670dd9f.

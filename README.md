@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 114 | 49 | 9 | 40 | 2 |
+| 115 | 50 | 9 | 40 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [OpenFeature CLI](https://github.com/open-feature/cli) (CNCF) | [#305 - decode YAML file sources in loadFlagsFromData](https://github.com/open-feature/cli/pull/305) | 🟡 In review | 16 Dec 2026 |
 | [Microsoft MCP](https://github.com/microsoft/mcp) (Microsoft) | [#4474 - validate and quote the azqr resource group](https://github.com/microsoft/mcp/pull/4474) | 🟡 In review | 16 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#850 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/850) | 🟡 In review | 15 Dec 2026 |
 | [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | [#11116 - analyze the active Action definition in the Code Map](https://github.com/sugarlabs/musicblocks/pull/11116) | 🟡 In review | 15 Dec 2026 |

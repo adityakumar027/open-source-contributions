@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 115 | 50 | 9 | 40 | 2 |
+| 115 | 50 | 8 | 41 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -94,7 +94,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#357 - Remove the unused semver dev dependency from the ECharts package](https://github.com/grafana/dataviz/pull/357) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Argo CD](https://github.com/argoproj/argo-cd) (CNCF) | [#31363 - Revert enable auto-sync checkbox when confirmation is cancelled](https://github.com/argoproj/argo-cd/pull/31363) | 🟣 Merged 1 Dec 2026 | 30 Nov 2026 |
 | [Microsoft VS Code MSSQL](https://github.com/microsoft/vscode-mssql) | [#23340 - Fix JSON cell link losing decimal formatting in query results](https://github.com/microsoft/vscode-mssql/pull/23340) | 🟡 In review | 30 Nov 2026 |
-| [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟢 Approved by Catalin-Stratulat-Ericsson, mozesl-nokia (human; not merged) | 30 Nov 2026 |
+| [kpt](https://github.com/kptdev/kpt) (Google) | [#4897 - Don't read Kptfiles of .krmignore-excluded subpackages](https://github.com/kptdev/kpt/pull/4897) | 🟣 Merged 16 Dec 2026 | 30 Nov 2026 |
 | [OpenKruise Charts](https://github.com/openkruise/charts) (CNCF) | [#234 - Set WEBHOOK_PORT from rollout.webhook.port](https://github.com/openkruise/charts/pull/234) | 🟡 In review | 30 Nov 2026 |
 | [Microsoft TypeSpec](https://github.com/microsoft/typespec) | [#12683 - Name union variants from const discriminator values in tsp-openapi3](https://github.com/microsoft/typespec/pull/12683) | 🔴 Closed (not accepting external PRs) | 30 Nov 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#356 - chore(echarts): remove the unused semver dev dependency](https://github.com/grafana/dataviz/pull/356) | 🔴 Closed (replaced by [#357](https://github.com/grafana/dataviz/pull/357)) | 30 Nov 2026 |
@@ -131,6 +131,9 @@ Live tracker of my open source pull requests across major projects. Updated as P
 Drafts are not counted as in review. Backstage limits contributors without write access to five ready open PRs; the two tested scaffolder fixes remain drafts until a slot opens.
 
 ## Details
+
+### kpt #4897
+Partial fix for [#4868](https://github.com/kptdev/kpt/issues/4868). `kpt fn eval`/`source` read the Kptfiles of subpackages that `.krmignore` excludes, so an old-version or unknown-field Kptfile in an ignored directory failed the scan. The reachable Kptfile set now comes from the reader's `FileSkipFunc`, which kyaml only calls for files `.krmignore` did not exclude, so an ignored Kptfile is never read whatever is in it, and a reachable empty one still errors as before. 2 files, +134 -25. Opened 30 Nov 2026; approved by Catalin-Stratulat-Ericsson and mozesl-nokia. On 16 Dec the k8s1.35 live-apply leg timed out on a CR reconcile and passed on liamfallon's re-run; liamfallon merged it the same day in 1f07806.
 
 ### KubeVela #8010
 Fixes [#7897](https://github.com/kubevela/kubevela/issues/7897). `defkit.Format` only handled the exact template `port-%v`, so `Format("svc-%v", port)` generated the literal `"svc-%v"` while the Go side ran `fmt.Sprintf`; any template now renders one `strconv.FormatInt` per `%v`, and a `%v`/argument mismatch stays text. `Status().Format` and `Status().Concat` wrote their text between quotes unescaped, so a backslash, a quote or a control character produced CUE that does not parse; a new `cueEscape` escapes them, with `\uXXXX` for control characters since CUE has no `\x`. Tests parse the generated CUE; the `svc-%v` and backslash cases fail on main. 1533 package tests pass, with the same 5 pre-existing failures with and without the change. Opened 13 Dec 2026.

@@ -6,13 +6,14 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 117 | 52 | 8 | 41 | 2 |
+| 118 | 53 | 8 | 41 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
-| [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#414 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/414) | 🟡 In review | 17 Dec 2026 |
+| [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#415 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/415) | 🟡 In review | 17 Dec 2026 |
+| [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#414 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/414) | 🔷 Superseded (branch recreated for the DCO sign-off; reopened as [#415](https://github.com/crossplane/function-sdk-go/pull/415)) | 17 Dec 2026 |
 | [Azure Developer CLI](https://github.com/Azure/azure-dev) (Microsoft) | [#11197 - answer 100-continue on reused proxy connections](https://github.com/Azure/azure-dev/pull/11197) | 🟡 In review | 17 Dec 2026 |
 | [OpenFeature CLI](https://github.com/open-feature/cli) (CNCF) | [#305 - decode YAML file sources in loadFlagsFromData](https://github.com/open-feature/cli/pull/305) | 🟡 In review | 16 Dec 2026 |
 | [Microsoft MCP](https://github.com/microsoft/mcp) (Microsoft) | [#4474 - validate and quote the azqr resource group](https://github.com/microsoft/mcp/pull/4474) | 🟡 In review | 16 Dec 2026 |

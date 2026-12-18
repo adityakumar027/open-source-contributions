@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 118 | 52 | 8 | 41 | 2 |
+| 118 | 51 | 8 | 42 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -18,7 +18,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [OpenFeature CLI](https://github.com/open-feature/cli) (CNCF) | [#305 - decode YAML file sources in loadFlagsFromData](https://github.com/open-feature/cli/pull/305) | 🟡 In review | 16 Dec 2026 |
 | [Microsoft MCP](https://github.com/microsoft/mcp) (Microsoft) | [#4474 - validate and quote the azqr resource group](https://github.com/microsoft/mcp/pull/4474) | 🟡 In review | 16 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#850 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/850) | 🟡 In review | 15 Dec 2026 |
-| [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | [#11116 - analyze the active Action definition in the Code Map](https://github.com/sugarlabs/musicblocks/pull/11116) | 🟡 In review | 15 Dec 2026 |
+| [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | [#11116 - analyze the active Action definition in the Code Map](https://github.com/sugarlabs/musicblocks/pull/11116) | 🟣 Merged 18 Dec 2026 | 15 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8014 - keep an Application's status current after its workflow has stopped](https://github.com/kubevela/kubevela/pull/8014) | 🔴 Closed (maintainer closed it: the issue has to be assigned before a PR is opened) | 14 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8012 - remove stale records as the keeper, not the app user](https://github.com/kubevela/kubevela/pull/8012) | 🔴 Closed (maintainer closed it: the issue has to be assigned before a PR is opened) | 14 Dec 2026 |
 | [Cloudflare Workers OAuth Provider](https://github.com/cloudflare/workers-oauth-provider) (Cloudflare) | [#447 - do not recreate a grant revoked during a refresh](https://github.com/cloudflare/workers-oauth-provider/pull/447) | 🟡 In review | 14 Dec 2026 |

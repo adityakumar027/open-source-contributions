@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 126 | 49 | 7 | 46 | 2 |
+| 127 | 50 | 7 | 46 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (GSoC) | [#11274 - green the Jest job on master](https://github.com/sugarlabs/musicblocks/pull/11274) | 🟡 In review | 18 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1102 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/1102) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1101 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/1101) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8057 - render any Format template and escape status text](https://github.com/kubevela/kubevela/pull/8057) | 🟡 In review | 18 Dec 2026 |

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 126 | 52 | 7 | 43 | 2 |
+| 126 | 51 | 7 | 44 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -17,7 +17,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8057 - render any Format template and escape status text](https://github.com/kubevela/kubevela/pull/8057) | 🟡 In review | 18 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8056 - render any Format template and escape status text](https://github.com/kubevela/kubevela/pull/8056) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#8057](https://github.com/kubevela/kubevela/pull/8057)) | 18 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#395 - make the legacy op HTTP helpers send their request](https://github.com/kubevela/workflow/pull/395) | 🟡 In review | 18 Dec 2026 |
-| [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#415 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/415) | 🟡 In review | 17 Dec 2026 |
+| [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#415 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/415) | 🟣 Merged 18 Dec 2026 | 17 Dec 2026 |
 | [Crossplane function-sdk-go](https://github.com/crossplane/function-sdk-go) (CNCF) | [#414 - read the desired composite readiness](https://github.com/crossplane/function-sdk-go/pull/414) | 🔷 Superseded (branch recreated for the DCO sign-off; reopened as [#415](https://github.com/crossplane/function-sdk-go/pull/415)) | 17 Dec 2026 |
 | [Azure Developer CLI](https://github.com/Azure/azure-dev) (Microsoft) | [#11197 - answer 100-continue on reused proxy connections](https://github.com/Azure/azure-dev/pull/11197) | 🟡 In review | 17 Dec 2026 |
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#655 - validate hub-url instead of letting the request fail](https://github.com/privateerproj/pvtr/pull/655) | 🔴 Closed (maintainer closed it unmerged) | 17 Dec 2026 |

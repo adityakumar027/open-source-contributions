@@ -6,14 +6,14 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 126 | 50 | 7 | 45 | 2 |
+| 126 | 49 | 7 | 46 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1102 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/1102) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |
-| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1101 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/1101) | 🟡 In review | 18 Dec 2026 |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1101 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/1101) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8057 - render any Format template and escape status text](https://github.com/kubevela/kubevela/pull/8057) | 🟡 In review | 18 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8056 - render any Format template and escape status text](https://github.com/kubevela/kubevela/pull/8056) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#8057](https://github.com/kubevela/kubevela/pull/8057)) | 18 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#395 - make the legacy op HTTP helpers send their request](https://github.com/kubevela/workflow/pull/395) | 🟡 In review | 18 Dec 2026 |

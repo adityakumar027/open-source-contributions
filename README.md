@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 132 | 52 | 7 | 48 | 2 |
+| 133 | 53 | 7 | 48 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#397 - Fix(kube): refuse a patch on #Apply instead of dropping it](https://github.com/kubevela/workflow/pull/397) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#396 - state what the wfStatus guard can and cannot tell apart](https://github.com/kubevela/workflow/pull/396) | 🟡 In review | 21 Dec 2026 |
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#704 - refuse to install into another user’s home as root](https://github.com/privateerproj/pvtr/pull/704) | 🟡 In review | 21 Dec 2026 |
 | [Google ADK Go](https://github.com/google/adk-go) (Google) | [#3043 - count tool-use and thought tokens in the console usage line](https://github.com/google/adk-go/pull/3043) | 🟡 🟣 Merged 21 Dec 2026| 20 Dec 2026 |

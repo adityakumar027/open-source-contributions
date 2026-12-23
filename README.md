@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 134 | 54 | 7 | 48 | 2 |
+| 134 | 53 | 8 | 48 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -41,7 +41,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Cloudflare Workers OAuth Provider](https://github.com/cloudflare/workers-oauth-provider) (Cloudflare) | [#447 - do not recreate a grant revoked during a refresh](https://github.com/cloudflare/workers-oauth-provider/pull/447) | 🟡 In review | 14 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#384 - make the legacy op HTTP helpers send their request](https://github.com/kubevela/workflow/pull/384) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#395](https://github.com/kubevela/workflow/pull/395)) | 14 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8010 - render any Format template, and escape status text](https://github.com/kubevela/kubevela/pull/8010) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#8057](https://github.com/kubevela/kubevela/pull/8057)) | 13 Dec 2026 |
-| [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19512 - ignore a trailing slash in a routing path_template](https://github.com/googleapis/google-cloud-python/pull/19512) | 🟡 In review | 13 Dec 2026 |
+| [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19512 - ignore a trailing slash in a routing path_template](https://github.com/googleapis/google-cloud-python/pull/19512) | 🟢 Approved by daniel-sanche (human; not merged) | 13 Dec 2026 |
 | [Jaeger](https://github.com/jaegertracing/jaeger) (CNCF) | [#10473 - refuse a predicate where Python needs a truth value](https://github.com/jaegertracing/jaeger/pull/10473) | 🟡 In review | 13 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#823 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/823) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#1102](https://github.com/grafana/dataviz/pull/1102)) | 13 Dec 2026 |
 | [OpenFeature Rust SDK](https://github.com/open-feature/rust-sdk) (CNCF) | [#209 - expose the provider status on the client and add FATAL](https://github.com/open-feature/rust-sdk/pull/209) | 🟡 In review | 13 Dec 2026 |

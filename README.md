@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 134 | 53 | 8 | 48 | 2 |
+| 134 | 53 | 7 | 49 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -129,7 +129,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [flagd testbed](https://github.com/open-feature/flagd-testbed) (CNCF) | [#455 - Check unchanged flags are absent from change events](https://github.com/open-feature/flagd-testbed/pull/455) | 🟣 Merged 27 Nov 2026 | 26 Nov 2026 |
 | [Kyverno Policies](https://github.com/kyverno/policies) | [#1764 - Treat dropping ALL as dropping NET_RAW](https://github.com/kyverno/policies/pull/1764) | 🟢 Approved by MaxRink (human; not merged) | 26 Nov 2026 |
 | [Apicurio Registry](https://github.com/Apicurio/apicurio-registry) | [#11497 - Use the config Boolean converter for the experimental gate](https://github.com/Apicurio/apicurio-registry/pull/11497) | 🟡 In review | 26 Nov 2026 |
-| [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37151 - fix(search-backend-module-elasticsearch): set minimum_should_match when filters are present](https://github.com/backstage/backstage/pull/37151) | 🟢 Approved by AmbrishRamachandiran (human; not merged) | 26 Nov 2026 |
+| [Backstage](https://github.com/backstage/backstage) (Spotify) | [#37151 - fix(search-backend-module-elasticsearch): set minimum_should_match when filters are present](https://github.com/backstage/backstage/pull/37151) | 🟣 Merged 23 Dec 2026 | 26 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138882 - Authn: Log missing user token at debug level instead of warn](https://github.com/grafana/grafana/pull/138882) | 🔴 Closed (maintainers closed the linked issue as intended behavior) | 25 Nov 2026 |
 | [Grafana](https://github.com/grafana/grafana) (Grafana Labs) | [#138815 - Plugins: preserve omitted settings in updateAppPluginSettings](https://github.com/grafana/grafana/pull/138815) | 🔷 Superseded (not counted as merged) | 24 Nov 2026 |
 | [Drone Tasking Manager](https://github.com/hotosm/drone-tm) (HOT) | [#938 - feat(flight-planner): add Potensic Eve (iOS) waypoints.json output](https://github.com/hotosm/drone-tm/pull/938) | 🟡 In review | 24 Nov 2026 |

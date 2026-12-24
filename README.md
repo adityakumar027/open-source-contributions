@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 134 | 52 | 7 | 49 | 2 |
+| 134 | 51 | 7 | 49 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -56,7 +56,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Knative Serving](https://github.com/knative/serving) (Knative) | [#16905 - Disable the OpenTelemetry SDK cardinality limit](https://github.com/knative/serving/pull/16905) | 🟡 In review | Dec 10 2026 |
 | [OPA](https://github.com/open-policy-agent/opa) (Open Policy Agent) | [#9751 - check the type of the cty header and iss claim in the JWT built-ins](https://github.com/open-policy-agent/opa/pull/9751) | 🟣 Merged 11 Dec 2026 | Dec 10 2026 |
 | [KubeVela catalog](https://github.com/kubevela/catalog) (CNCF) | [#882 - move ocm-hub-control-plane, istio and kruise off deprecated definitions](https://github.com/kubevela/catalog/pull/882) | 🟡 In review | 10 Dec 2026 |
-| [AzCLIPS](https://github.com/Azure/azclips) (Azure) | [#1584 - stamp the user-agent handler on subscription discovery requests](https://github.com/Azure/azclips/pull/1584) | 🟡 In review | Dec 10 2026 |
+| [AzCLIPS](https://github.com/Azure/azclips) (Azure) | [#1584 - stamp the user-agent handler on subscription discovery requests](https://github.com/Azure/azclips/pull/1584) | 🔴 Closed (in favour of #1597, a broader User-Agent rework) | Dec 10 2026 |
 | [Dataviz](https://github.com/grafana/dataviz) (Grafana) | [#685 - check the pinned heatmap tooltip after the pointer leaves the cell](https://github.com/grafana/dataviz/pull/685) | 🟣 Merged 10 Dec 2026 | Dec 10 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#7909 - Fix: keep a parameter's enum when several if branches declare it](https://github.com/kubevela/kubevela/pull/7909) | 🔷 Superseded (fixed upstream by [#7910](https://github.com/kubevela/kubevela/pull/7910); not counted as merged) | 9 Dec 2026 |
 | [OpenTelemetry Go Contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) (CNCF) | [#10554 - otelconf: best-effort host ID detection in the host resource detector](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10554) | 🟡 In review | 9 Dec 2026 |

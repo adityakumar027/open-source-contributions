@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 134 | 52 | 7 | 49 | 2 |
+| 135 | 53 | 7 | 49 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1146 - test(timePlot): dispose the charts the suite mounts](https://github.com/grafana/dataviz/pull/1146) | 🟡 In review | 26 Dec 2026 |
 | [Elastic terraform-provider-ec](https://github.com/elastic/terraform-provider-ec) (Elastic) | [#1173 - fix(scripts): validate the per-entity examples too](https://github.com/elastic/terraform-provider-ec/pull/1173) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#397 - Fix(kube): refuse a patch on #Apply instead of dropping it](https://github.com/kubevela/workflow/pull/397) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#396 - state what the wfStatus guard can and cannot tell apart](https://github.com/kubevela/workflow/pull/396) | 🟡 In review | 21 Dec 2026 |

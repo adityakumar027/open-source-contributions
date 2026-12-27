@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 137 | 55 | 7 | 49 | 2 |
+| 137 | 54 | 7 | 49 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -91,7 +91,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [AWS CDK Blocks](https://github.com/aws/cdk-blocks) (Amazon) | [#1914 - fix(hosting): stop logging ENOTDIR when an optional package is not installed](https://github.com/aws/cdk-blocks/pull/1914) | 🟣 Merged 8 Dec 2026 | 7 Dec 2026 |
 | [TypeScript DOM lib generator](https://github.com/microsoft/TypeScript-DOM-lib-generator) (Microsoft) | [#2613 - Type RTCRtpScriptTransform transfer as Transferable[](https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2613) | 🟣 Merged 9 Dec 2026 | 7 Dec 2026 |
 | [Google Cloud Python](https://github.com/googleapis/google-cloud-python) (Google) | [#19385 - fix(sqlalchemy-bigquery): quote column names in CLUSTER BY and PARTITION BY](https://github.com/googleapis/google-cloud-python/pull/19385) | 🟢 Approved by sindhuvy and sycai (human; not merged) | 6 Dec 2026 |
-| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🟡 In review | 6 Dec 2026 |
+| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#224 - Honour --fork in headless -p runs](https://github.com/microsoft/FreeHand/pull/224) | 🔷 Superseded (the same fix landed on main in [#665](https://github.com/microsoft/FreeHand/pull/665); closed 27 Dec 2026) | 6 Dec 2026 |
 | [Azure WALinuxAgent](https://github.com/Azure/WALinuxAgent) (Microsoft) | [#3737 - Exit with an error code when deprovision fails](https://github.com/Azure/WALinuxAgent/pull/3737) | 🟣 Merged 15 Dec 2026 | 6 Dec 2026 |
 | [AWS Session Manager Plugin](https://github.com/aws/session-manager-plugin) (Amazon) | [#166 - Trim the saved stty state so the terminal is restored on exit](https://github.com/aws/session-manager-plugin/pull/166) | 🟡 In review | 6 Dec 2026 |
 | [Google Cloud Node.js](https://github.com/googleapis/google-cloud-node) (Google) | [#10049 - fix(googleapis-common): fail the request when a multipart media body errors](https://github.com/googleapis/google-cloud-node/pull/10049) | 🟡 In review | 6 Dec 2026 |

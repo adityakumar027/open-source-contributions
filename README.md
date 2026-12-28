@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 138 | 54 | 7 | 50 | 2 |
+| 138 | 53 | 7 | 51 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -15,7 +15,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Grafana Alloy](https://github.com/grafana/alloy) (Grafana Labs) | [#8092 - fix(postgresdsn): Report a wrong scheme for a bare postgres](https://github.com/grafana/alloy/pull/8092) | 🟡 In review | 28 Dec 2026 |
 | [Adobe ECS](https://github.com/adobe/ecs) (Adobe) | [#63 - Fix a lookup inside a call on a row array of numbers](https://github.com/adobe/ecs/pull/63) | 🟡 In review | 27 Dec 2026 |
 | [AWS Smithy Go](https://github.com/aws/smithy-go) (Amazon) | [#790 - httpbinding: ignore body elements that match an HTTP-bound member](https://github.com/aws/smithy-go/pull/790) | 🟡 In review | 26 Dec 2026 |
-| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1146 - test(timePlot): dispose the charts the suite mounts](https://github.com/grafana/dataviz/pull/1146) | 🟡 In review | 26 Dec 2026 |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1146 - test(timePlot): dispose the charts the suite mounts](https://github.com/grafana/dataviz/pull/1146) | 🟣 Merged 28 Dec 2026 | 26 Dec 2026 |
 | [Elastic terraform-provider-ec](https://github.com/elastic/terraform-provider-ec) (Elastic) | [#1173 - fix(scripts): validate the per-entity examples too](https://github.com/elastic/terraform-provider-ec/pull/1173) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#397 - Fix(kube): refuse a patch on #Apply instead of dropping it](https://github.com/kubevela/workflow/pull/397) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#396 - state what the wfStatus guard can and cannot tell apart](https://github.com/kubevela/workflow/pull/396) | 🟡 In review | 21 Dec 2026 |

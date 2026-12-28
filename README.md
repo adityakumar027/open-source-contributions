@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 138 | 52 | 7 | 52 | 2 |
+| 138 | 51 | 7 | 52 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -41,7 +41,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | [#11116 - analyze the active Action definition in the Code Map](https://github.com/sugarlabs/musicblocks/pull/11116) | 🟣 Merged 18 Dec 2026 | 15 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8014 - keep an Application's status current after its workflow has stopped](https://github.com/kubevela/kubevela/pull/8014) | 🔴 Closed (maintainer closed it: the issue has to be assigned before a PR is opened) | 14 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8012 - remove stale records as the keeper, not the app user](https://github.com/kubevela/kubevela/pull/8012) | 🔴 Closed (maintainer closed it: the issue has to be assigned before a PR is opened) | 14 Dec 2026 |
-| [OpenFeature Go SDK](https://github.com/open-feature/go-sdk) (CNCF) | [#699 - restrict event metadata to the values the spec allows](https://github.com/open-feature/go-sdk/pull/699) | 🟡 In review | 14 Dec 2026 |
+| [OpenFeature Go SDK](https://github.com/open-feature/go-sdk) (CNCF) | [#699 - restrict event metadata to the values the spec allows](https://github.com/open-feature/go-sdk/pull/699) | 🔴 Closed (maintainer closed it 29 Dec: a breaking change, and v2 work is not being merged yet; the idea stays open in [#693](https://github.com/open-feature/go-sdk/issues/693)) | 14 Dec 2026 |
 | [Cloudflare Workers OAuth Provider](https://github.com/cloudflare/workers-oauth-provider) (Cloudflare) | [#447 - do not recreate a grant revoked during a refresh](https://github.com/cloudflare/workers-oauth-provider/pull/447) | 🟡 In review | 14 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#384 - make the legacy op HTTP helpers send their request](https://github.com/kubevela/workflow/pull/384) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#395](https://github.com/kubevela/workflow/pull/395)) | 14 Dec 2026 |
 | [KubeVela](https://github.com/kubevela/kubevela) (CNCF) | [#8010 - render any Format template, and escape status text](https://github.com/kubevela/kubevela/pull/8010) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#8057](https://github.com/kubevela/kubevela/pull/8057)) | 13 Dec 2026 |

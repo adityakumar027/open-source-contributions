@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 137 | 54 | 7 | 49 | 2 |
+| 137 | 53 | 7 | 50 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -102,7 +102,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) (Amazon) | [#6619 - fix(train): honor SAGEMAKER_VALIDATE_ROLE in staging bucket check](https://github.com/aws/sagemaker-python-sdk/pull/6619) | 🟡 In review | 3 Dec 2026 |
 | [AWS CLI](https://github.com/aws/aws-cli) (Amazon) | [#11019 - Fix table output for lists that mix a scalar and a dict](https://github.com/aws/aws-cli/pull/11019) | 🟡 In review | 3 Dec 2026 |
 | [OpenFeature Rust SDK Contrib](https://github.com/open-feature/rust-sdk-contrib) (CNCF) | [#200 - test(flagd-evaluation-engine): cover computed fractional variants](https://github.com/open-feature/rust-sdk-contrib/pull/200) | 🟡 In review | 3 Dec 2026 |
-| [OpenFeature Java SDK Contrib](https://github.com/open-feature/java-sdk-contrib) (CNCF) | [#2001 - fix(flagd-core): treat an empty targeting key as missing in fractional](https://github.com/open-feature/java-sdk-contrib/pull/2001) | 🟡 In review | 3 Dec 2026 |
+| [OpenFeature Java SDK Contrib](https://github.com/open-feature/java-sdk-contrib) (CNCF) | [#2001 - fix(flagd-core): treat an empty targeting key as missing in fractional](https://github.com/open-feature/java-sdk-contrib/pull/2001) | 🟣 Merged 28 Dec 2026 | 3 Dec 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1412 - fix: validate old and new upstream packages on v1alpha2 upgrade](https://github.com/kptdev/porch/pull/1412) | 🟣 Merged 4 Dec 2026 | 3 Dec 2026 |
 | [Netflix Photon](https://github.com/Netflix/photon) (Netflix) | [#426 - Validate RGBAComponents order in J2CLayout](https://github.com/Netflix/photon/pull/426) | 🟡 In review | 3 Dec 2026 |
 | [kpt porch](https://github.com/kptdev/porch) (Google) | [#1410 - fix: reject package names with a leading slash](https://github.com/kptdev/porch/pull/1410) | 🟣 Merged 15 Dec 2026 | 2 Dec 2026 |

@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 138 | 53 | 7 | 51 | 2 |
+| 138 | 52 | 7 | 52 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -22,7 +22,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#704 - refuse to install into another user’s home as root](https://github.com/privateerproj/pvtr/pull/704) | 🟡 In review | 21 Dec 2026 |
 | [Google ADK Go](https://github.com/google/adk-go) (Google) | [#3043 - count tool-use and thought tokens in the console usage line](https://github.com/google/adk-go/pull/3043) | 🟣 Merged 21 Dec 2026| 20 Dec 2026 |
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#689 - keep the selected hub in the install hints](https://github.com/privateerproj/pvtr/pull/689) | 🟣 Merged 21 Dec 2026 | 19 Dec 2026 |
-| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1125 - count the annotation lanes in the x-axis pan band](https://github.com/grafana/dataviz/pull/1125) | 🟡 In review | 19 Dec 2026 |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1125 - count the annotation lanes in the x-axis pan band](https://github.com/grafana/dataviz/pull/1125) | 🟣 Merged 29 Dec 2026 | 19 Dec 2026 |
 | [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (GSoC) | [#11274 - green the Jest job on master](https://github.com/sugarlabs/musicblocks/pull/11274) | 🔴 Closed (duplicate of [#11244](https://github.com/sugarlabs/musicblocks/pull/11244)) | 18 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1102 - ignore Y min and max on bucket rows](https://github.com/grafana/dataviz/pull/1102) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1101 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/1101) | 🟣 Merged 18 Dec 2026 | 18 Dec 2026 |

@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 138 | 51 | 7 | 52 | 2 |
+| 139 | 52 | 7 | 52 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1209 - take the bar band from the X values on a number x axis](https://github.com/grafana/dataviz/pull/1209) | 🟡 In review | 29 Dec 2026 |
 | [Grafana Alloy](https://github.com/grafana/alloy) (Grafana Labs) | [#8092 - fix(postgresdsn): Report a wrong scheme for a bare postgres](https://github.com/grafana/alloy/pull/8092) | 🟡 In review | 28 Dec 2026 |
 | [Adobe ECS](https://github.com/adobe/ecs) (Adobe) | [#63 - Fix a lookup inside a call on a row array of numbers](https://github.com/adobe/ecs/pull/63) | 🟡 In review | 27 Dec 2026 |
 | [AWS Smithy Go](https://github.com/aws/smithy-go) (Amazon) | [#790 - httpbinding: ignore body elements that match an HTTP-bound member](https://github.com/aws/smithy-go/pull/790) | 🟡 In review | 26 Dec 2026 |

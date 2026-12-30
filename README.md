@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 142 | 54 | 7 | 53 | 2 |
+| 142 | 53 | 7 | 53 | 2 |
 
 ## 🔀 Pull Requests
 

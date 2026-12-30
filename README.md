@@ -6,13 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 141 | 53 | 7 | 53 | 2 |
+| 141 | 52 | 7 | 53 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
-| [Cloudflare cf](https://github.com/cloudflare/cf) (Cloudflare) | [#1151 - fix(cli): stop a write at the first redirect](https://github.com/cloudflare/cf/pull/1151) | 🟡 In review | 30 Dec 2026 |
+| [Cloudflare cf](https://github.com/cloudflare/cf) (Cloudflare) | 🔴 Closed (auto-closed, vouched collaborators only) | 30 Dec 2026 |
 | [Microsoft vscode-jupyter](https://github.com/microsoft/vscode-jupyter) (Microsoft) | [#17635 - fix: read the debugger variables one call at a time](https://github.com/microsoft/vscode-jupyter/pull/17635) | 🟡 In review | 30 Dec 2026 |
 | [Google ADK Go](https://github.com/google/adk-go) (Google) | [#3291 - stop the flow when the invocation has ended](https://github.com/google/adk-go/pull/3291) | 🔴 Closed (withdrawn, the issue author is fixing it in [#3292](https://github.com/google/adk-go/pull/3292)) | 29 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1209 - take the bar band from the X values on a number x axis](https://github.com/grafana/dataviz/pull/1209) | 🟣 Merged 29 Dec 2026 | 29 Dec 2026 |

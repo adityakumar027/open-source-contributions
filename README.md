@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 143 | 54 | 7 | 53 | 2 |
+| 144 | 55 | 7 | 53 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1438 - Join a pasted emoji's UTF-16 halves before the journal write](https://github.com/microsoft/FreeHand/pull/1438) | 🟡 In review | 31 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1391 - fix(cartesian): show the Histogram field options in histogram mode only](https://github.com/grafana/dataviz/pull/1391) | 🟡 In review | 31 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1290 - fix(cartesian): give No data when an override hides every value field](https://github.com/grafana/dataviz/pull/1290) | 🟡 In review | 30 Dec 2026 |
 | [Cloudflare cf](https://github.com/cloudflare/cf) (Cloudflare) | [#1151 - fix(cli): stop a write at the first redirect](https://github.com/cloudflare/cf/pull/1151) | 🔴 Closed (auto-closed, vouched collaborators only) | 30 Dec 2026 |

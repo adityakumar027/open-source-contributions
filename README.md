@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 147 | 60 | 4 | 54 | 2 |
+| 148 | 59 | 4 | 55 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Minder](https://github.com/mindersec/minder) (Minder) | [#7851 - charge MkdirAll for the segments it creates](https://github.com/mindersec/minder/pull/7851) | 🟡 In review | 1 Jan 2027 |
 | [Cloudflare cfssl](https://github.com/cloudflare/cfssl) (Cloudflare) | [#1495 - certinfo: name RSA-PSS signatures and list every email and URI SAN](https://github.com/cloudflare/cfssl/pull/1495) | 🟡 In review | 1 Jan 2027 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1438 - Join a pasted emoji's UTF-16 halves before the journal write](https://github.com/microsoft/FreeHand/pull/1438) | 🟡 In review | 31 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1493 - GUI: allow plain HTTP for a model server on the local network](https://github.com/microsoft/FreeHand/pull/1493) | 🟡 In review | 1 Jan 2027 |
@@ -29,7 +30,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Elastic terraform-provider-ec](https://github.com/elastic/terraform-provider-ec) (Elastic) | [#1173 - fix(scripts): validate the per-entity examples too](https://github.com/elastic/terraform-provider-ec/pull/1173) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#397 - Fix(kube): refuse a patch on #Apply instead of dropping it](https://github.com/kubevela/workflow/pull/397) | 🟡 In review | 22 Dec 2026 |
 | [KubeVela Workflow](https://github.com/kubevela/workflow) (CNCF) | [#396 - state what the wfStatus guard can and cannot tell apart](https://github.com/kubevela/workflow/pull/396) | 🟡 In review | 21 Dec 2026 |
-| [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#704 - refuse to install into another user’s home as root](https://github.com/privateerproj/pvtr/pull/704) | 🟡 In review | 21 Dec 2026 |
+| [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#704 - refuse to install into another user’s home as root](https://github.com/privateerproj/pvtr/pull/704) | 🟣 Merged 1 Jan 2027 | 21 Dec 2026 |
 | [Google ADK Go](https://github.com/google/adk-go) (Google) | [#3043 - count tool-use and thought tokens in the console usage line](https://github.com/google/adk-go/pull/3043) | 🟣 Merged 21 Dec 2026| 20 Dec 2026 |
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#689 - keep the selected hub in the install hints](https://github.com/privateerproj/pvtr/pull/689) | 🟣 Merged 21 Dec 2026 | 19 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1125 - count the annotation lanes in the x-axis pan band](https://github.com/grafana/dataviz/pull/1125) | 🟣 Merged 29 Dec 2026 | 19 Dec 2026 |
@@ -45,7 +46,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#655 - validate hub-url instead of letting the request fail](https://github.com/privateerproj/pvtr/pull/655) | 🔴 Closed (maintainer closed it unmerged) | 17 Dec 2026 |
 | [OpenFeature CLI](https://github.com/open-feature/cli) (CNCF) | [#305 - decode YAML file sources in loadFlagsFromData](https://github.com/open-feature/cli/pull/305) | 🟡 In review | 16 Dec 2026 |
 | [Zarf](https://github.com/zarf-dev/zarf) | [#5815 - cover the untested package helpers](https://github.com/zarf-dev/zarf/pull/5815) | 🔴 Closed (maintainer closed it unmerged) | 16 Dec 2026 |
-| [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#646 - name the version lookup when a pin meets a v-prefix](https://github.com/privateerproj/pvtr/pull/646) | 🟡 In review | 16 Dec 2026 |
+| [Privateer pvtr](https://github.com/privateerproj/pvtr) | [#646 - name the version lookup when a pin meets a v-prefix](https://github.com/privateerproj/pvtr/pull/646) | 🔴 Closed unmerged by a maintainer (1 Jan 2027) | 16 Dec 2026 |
 | [Microsoft MCP](https://github.com/microsoft/mcp) (Microsoft) | [#4474 - validate and quote the azqr resource group](https://github.com/microsoft/mcp/pull/4474) | 🟡 In review | 16 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#850 - stop the peer ranges accepting @grafana/ui 13.4](https://github.com/grafana/dataviz/pull/850) | 🔷 Superseded (signed rebuild with a DCO sign-off; reopened as [#1101](https://github.com/grafana/dataviz/pull/1101)) | 15 Dec 2026 |
 | [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | [#11116 - analyze the active Action definition in the Code Map](https://github.com/sugarlabs/musicblocks/pull/11116) | 🟣 Merged 18 Dec 2026 | 15 Dec 2026 |

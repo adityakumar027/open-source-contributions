@@ -6,7 +6,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 148 | 59 | 4 | 55 | 2 |
+| 148 | 58 | 4 | 56 | 2 |
 
 ## 🔀 Pull Requests
 
@@ -15,7 +15,7 @@ Live tracker of my open source pull requests across major projects. Updated as P
 | [Minder](https://github.com/mindersec/minder) (Minder) | [#7851 - charge MkdirAll for the segments it creates](https://github.com/mindersec/minder/pull/7851) | 🟡 In review | 1 Jan 2027 |
 | [Cloudflare cfssl](https://github.com/cloudflare/cfssl) (Cloudflare) | [#1495 - certinfo: name RSA-PSS signatures and list every email and URI SAN](https://github.com/cloudflare/cfssl/pull/1495) | 🟡 In review | 1 Jan 2027 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1438 - Join a pasted emoji's UTF-16 halves before the journal write](https://github.com/microsoft/FreeHand/pull/1438) | 🟡 In review | 31 Dec 2026 |
-| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1493 - GUI: allow plain HTTP for a model server on the local network](https://github.com/microsoft/FreeHand/pull/1493) | 🟡 In review | 1 Jan 2027 |
+| [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1493 - GUI: allow plain HTTP for a model server on the local network](https://github.com/microsoft/FreeHand/pull/1493) | 🟣 Merged 1 Jan 2027 | 1 Jan 2027 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1391 - fix(cartesian): show the Histogram field options in histogram mode only](https://github.com/grafana/dataviz/pull/1391) | 🟡 In review | 31 Dec 2026 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1420 - fix(echarts): keep a pinned tooltip open across legend clicks](https://github.com/grafana/dataviz/pull/1420) | 🟡 In review | 1 Jan 2027 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1290 - fix(cartesian): give No data when an override hides every value field](https://github.com/grafana/dataviz/pull/1290) | 🟣 Merged 31 Dec 2026 | 30 Dec 2026 |

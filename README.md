@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 146 | 59 | 4 | 54 | 2 |
+| 147 | 60 | 4 | 54 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Cloudflare cfssl](https://github.com/cloudflare/cfssl) (Cloudflare) | [#1495 - certinfo: name RSA-PSS signatures and list every email and URI SAN](https://github.com/cloudflare/cfssl/pull/1495) | 🟡 In review | 1 Jan 2027 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1438 - Join a pasted emoji's UTF-16 halves before the journal write](https://github.com/microsoft/FreeHand/pull/1438) | 🟡 In review | 31 Dec 2026 |
 | [Microsoft FreeHand](https://github.com/microsoft/FreeHand) (Microsoft) | [#1493 - GUI: allow plain HTTP for a model server on the local network](https://github.com/microsoft/FreeHand/pull/1493) | 🟡 In review | 1 Jan 2027 |
 | [Grafana dataViz](https://github.com/grafana/dataviz) (Grafana Labs) | [#1391 - fix(cartesian): show the Histogram field options in histogram mode only](https://github.com/grafana/dataviz/pull/1391) | 🟡 In review | 31 Dec 2026 |

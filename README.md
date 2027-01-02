@@ -6,12 +6,13 @@ Live tracker of my open source pull requests across major projects. Updated as P
 
 | Opened | In review | Approved | Merged | Drafts |
 | :---: | :---: | :---: | :---: | :---: |
-| 151 | 59 | 4 | 56 | 2 |
+| 152 | 60 | 4 | 56 | 2 |
 
 ## 🔀 Pull Requests
 
 | Project | Pull Request | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [Privateer pvtr](https://github.com/privateerproj/pvtr) (Privateer) | [#770 - test(cmd): clear PVTR_HUB_URL in TestMain so a local hub does not fail the suite](https://github.com/privateerproj/pvtr/pull/770) | 🟡 In review | 2 Jan 2027 |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) (Microsoft) | [#5939 - MAINT: anchor a score to its own piece when the original was never stored](https://github.com/microsoft/PyRIT/pull/5939) | 🟡 In review | 2 Jan 2027 |
 | [Grafana Mimir](https://github.com/grafana/mimir) (Grafana Labs) | [#18005 - Distributor: do not delete an HA replica that was refreshed during the cleanup](https://github.com/grafana/mimir/pull/18005) | 🟡 In review | 2 Jan 2027 |
 | [Minder](https://github.com/mindersec/minder) (Minder) | [#7851 - charge MkdirAll for the segments it creates](https://github.com/mindersec/minder/pull/7851) | 🔴 Closed unmerged by a maintainer (2 Jan 2027) | 1 Jan 2027 |
